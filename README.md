@@ -66,7 +66,7 @@
 41. [JimLiu/baoyu-skills (28k ⭐)](#41-jimliubaoyu-skills-28k-)
 42. [agentskills/agentskills (28k ⭐)](#42-agentskillsagentskills-28k-)
 
-→ [备选榜（72 条）](./README.overflow.md)
+→ [备选榜（73 条）](./README.overflow.md)
 
 ---
 

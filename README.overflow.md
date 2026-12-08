@@ -44,43 +44,44 @@
 33. [humanlayer/skills (6.1k ⭐)](#33-humanlayerskills-61k-)
 34. [geeklee/srt-whiteboard-animation (6.1k ⭐)](#34-geekleesrt-whiteboard-animation-61k-)
 35. [google-gemini/gemini-skills (5.1k ⭐)](#35-google-geminigemini-skills-51k-)
-36. [anthropics/claude-plugins-community (5k ⭐)](#36-anthropicsclaude-plugins-community-5k-)
-37. [Nanako0129/sepia (4.1k ⭐)](#37-nanako0129sepia-41k-)
-38. [Dimillian/Skills (4.1k ⭐)](#38-dimillianskills-41k-)
-39. [gotalab/cc-sdd (3.8k ⭐)](#39-gotalabcc-sdd-38k-)
-40. [yanliudesign/mono-color-skill (3.8k ⭐)](#40-yanliudesignmono-color-skill-38k-)
-41. [axtonliu/axton-obsidian-visual-skills (3.7k ⭐)](#41-axtonliuaxton-obsidian-visual-skills-37k-)
-42. [larashero3-dotcom/writing-dna-skill (3.4k ⭐)](#42-larashero3-dotcomwriting-dna-skill-34k-)
-43. [microsoft/skills (3.3k ⭐)](#43-microsoftskills-33k-)
-44. [pasky/chrome-cdp-skill (3.3k ⭐)](#44-paskychrome-cdp-skill-33k-)
-45. [FreedomIntelligence/OpenClaw-Medical-Skills (3.1k ⭐)](#45-freedomintelligenceopenclaw-medical-skills-31k-)
-46. [cisco-ai-defense/skill-scanner (2.8k ⭐)](#46-cisco-ai-defenseskill-scanner-28k-)
-47. [AMAP-ML/SkillClaw (2.8k ⭐)](#47-amap-mlskillclaw-28k-)
-48. [threerocks/hand-drawn-styles (2.8k ⭐)](#48-threerockshand-drawn-styles-28k-)
-49. [hyhmrright/brooks-lint (1.6k ⭐)](#49-hyhmrrightbrooks-lint-16k-)
-50. [imxv/Pretty-mermaid-skills (1.6k ⭐)](#50-imxvpretty-mermaid-skills-16k-)
-51. [open-gsd/gsd-pi (1.4k ⭐)](#51-open-gsdgsd-pi-14k-)
-52. [wuji-labs/nopua (1.4k ⭐)](#52-wuji-labsnopua-14k-)
-53. [modu-ai/moai-adk (1.3k ⭐)](#53-modu-aimoai-adk-13k-)
-54. [alesha-pro/tools (1.2k ⭐)](#54-alesha-protools-12k-)
-55. [Kappaemme-git/codex-startup-pressure-test-skill (995 ⭐)](#55-kappaemme-gitcodex-startup-pressure-test-skill-995-)
-56. [warpdotdev/oz-skills (821 ⭐)](#56-warpdotdevoz-skills-821-)
-57. [warpdotdev/common-skills (767 ⭐)](#57-warpdotdevcommon-skills-767-)
-58. [microsoft/Resource2Skill (609 ⭐)](#58-microsoftresource2skill-609-)
-59. [zhouwei713/luobo-ppt (549 ⭐)](#59-zhouwei713luobo-ppt-549-)
-60. [antvis/chart-visualization-skills (547 ⭐)](#60-antvischart-visualization-skills-547-)
-61. [lazypay/Archscribe (394 ⭐)](#61-lazypayarchscribe-394-)
-62. [almendili/skills (388 ⭐)](#62-almendiliskills-388-)
-63. [provencher/codex-skills (278 ⭐)](#63-provenchercodex-skills-278-)
-64. [gnipbao/dao-skill (260 ⭐)](#64-gnipbaodao-skill-260-)
-65. [liby/dotfiles (155 ⭐)](#65-libydotfiles-155-)
-66. [gnurio/nurijanian-skills (133 ⭐)](#66-gnurionurijanian-skills-133-)
-67. [share-skills/pi (107 ⭐)](#67-share-skillspi-107-)
-68. [MichaelRochonnn/mckinsey-bcg-consulting (96 ⭐)](#68-michaelrochonnnmckinsey-bcg-consulting-96-)
-69. [didixuxu/didi-skills (88 ⭐)](#69-didixuxudidi-skills-88-)
-70. [YouMind-OpenLab/skills (82 ⭐)](#70-youmind-openlabskills-82-)
-71. [howoneai/xiaolin-explainer-packaging (77 ⭐)](#71-howoneaixiaolin-explainer-packaging-77-)
-72. [wind8ai/plan-handoff (1 ⭐)](#72-wind8aiplan-handoff-1-)
+36. [google-gemini/demolab (5.1k ⭐)](#36-google-geminidemolab-51k-)
+37. [anthropics/claude-plugins-community (5k ⭐)](#37-anthropicsclaude-plugins-community-5k-)
+38. [Nanako0129/sepia (4.1k ⭐)](#38-nanako0129sepia-41k-)
+39. [Dimillian/Skills (4.1k ⭐)](#39-dimillianskills-41k-)
+40. [gotalab/cc-sdd (3.8k ⭐)](#40-gotalabcc-sdd-38k-)
+41. [yanliudesign/mono-color-skill (3.8k ⭐)](#41-yanliudesignmono-color-skill-38k-)
+42. [axtonliu/axton-obsidian-visual-skills (3.7k ⭐)](#42-axtonliuaxton-obsidian-visual-skills-37k-)
+43. [larashero3-dotcom/writing-dna-skill (3.4k ⭐)](#43-larashero3-dotcomwriting-dna-skill-34k-)
+44. [microsoft/skills (3.3k ⭐)](#44-microsoftskills-33k-)
+45. [pasky/chrome-cdp-skill (3.3k ⭐)](#45-paskychrome-cdp-skill-33k-)
+46. [FreedomIntelligence/OpenClaw-Medical-Skills (3.1k ⭐)](#46-freedomintelligenceopenclaw-medical-skills-31k-)
+47. [cisco-ai-defense/skill-scanner (2.8k ⭐)](#47-cisco-ai-defenseskill-scanner-28k-)
+48. [AMAP-ML/SkillClaw (2.8k ⭐)](#48-amap-mlskillclaw-28k-)
+49. [threerocks/hand-drawn-styles (2.8k ⭐)](#49-threerockshand-drawn-styles-28k-)
+50. [hyhmrright/brooks-lint (1.6k ⭐)](#50-hyhmrrightbrooks-lint-16k-)
+51. [imxv/Pretty-mermaid-skills (1.6k ⭐)](#51-imxvpretty-mermaid-skills-16k-)
+52. [open-gsd/gsd-pi (1.4k ⭐)](#52-open-gsdgsd-pi-14k-)
+53. [wuji-labs/nopua (1.4k ⭐)](#53-wuji-labsnopua-14k-)
+54. [modu-ai/moai-adk (1.3k ⭐)](#54-modu-aimoai-adk-13k-)
+55. [alesha-pro/tools (1.2k ⭐)](#55-alesha-protools-12k-)
+56. [Kappaemme-git/codex-startup-pressure-test-skill (995 ⭐)](#56-kappaemme-gitcodex-startup-pressure-test-skill-995-)
+57. [warpdotdev/oz-skills (821 ⭐)](#57-warpdotdevoz-skills-821-)
+58. [warpdotdev/common-skills (767 ⭐)](#58-warpdotdevcommon-skills-767-)
+59. [microsoft/Resource2Skill (609 ⭐)](#59-microsoftresource2skill-609-)
+60. [zhouwei713/luobo-ppt (549 ⭐)](#60-zhouwei713luobo-ppt-549-)
+61. [antvis/chart-visualization-skills (547 ⭐)](#61-antvischart-visualization-skills-547-)
+62. [lazypay/Archscribe (394 ⭐)](#62-lazypayarchscribe-394-)
+63. [almendili/skills (388 ⭐)](#63-almendiliskills-388-)
+64. [provencher/codex-skills (278 ⭐)](#64-provenchercodex-skills-278-)
+65. [gnipbao/dao-skill (260 ⭐)](#65-gnipbaodao-skill-260-)
+66. [liby/dotfiles (155 ⭐)](#66-libydotfiles-155-)
+67. [gnurio/nurijanian-skills (133 ⭐)](#67-gnurionurijanian-skills-133-)
+68. [share-skills/pi (107 ⭐)](#68-share-skillspi-107-)
+69. [MichaelRochonnn/mckinsey-bcg-consulting (96 ⭐)](#69-michaelrochonnnmckinsey-bcg-consulting-96-)
+70. [didixuxu/didi-skills (88 ⭐)](#70-didixuxudidi-skills-88-)
+71. [YouMind-OpenLab/skills (82 ⭐)](#71-youmind-openlabskills-82-)
+72. [howoneai/xiaolin-explainer-packaging (77 ⭐)](#72-howoneaixiaolin-explainer-packaging-77-)
+73. [wind8ai/plan-handoff (1 ⭐)](#73-wind8aiplan-handoff-1-)
 
 ---
 
@@ -504,7 +505,19 @@
 
 ---
 
-## 36. anthropics/claude-plugins-community (5k ⭐)
+## 36. google-gemini/demolab (5.1k ⭐)
+
+**🔗** https://github.com/google-gemini/demolab  
+**🍴** Fork 298 | **🔄** Updated 2026-11-27  
+**👤** Gemini 团队 — DemoLab 维护者
+
+> Gemini 团队整理的 Agent Skills，提供前端设计和多 Agent 研究两项技能。前者指导网页布局、排版和动效；后者并行查找并核对来源，再整理成带引用的研究报告。
+
+**匹配能力**：🎨 视觉设计 · 📦 Skills 合集
+
+---
+
+## 37. anthropics/claude-plugins-community (5k ⭐)
 
 **🔗** https://github.com/anthropics/claude-plugins-community  
 **🍴** Fork 375 | **🔄** Updated 2026-12-08  
@@ -516,7 +529,7 @@
 
 ---
 
-## 37. Nanako0129/sepia (4.1k ⭐)
+## 38. Nanako0129/sepia (4.1k ⭐)
 
 **🔗** https://github.com/Nanako0129/sepia  
 **🍴** Fork 253 | **🔄** Updated 2026-12-07  
@@ -528,7 +541,7 @@
 
 ---
 
-## 38. Dimillian/Skills (4.1k ⭐)
+## 39. Dimillian/Skills (4.1k ⭐)
 
 **🔗** https://github.com/Dimillian/Skills  
 **🍴** Fork 210 | **🔄** Updated 2026-03-29  
@@ -540,7 +553,7 @@
 
 ---
 
-## 39. gotalab/cc-sdd (3.8k ⭐)
+## 40. gotalab/cc-sdd (3.8k ⭐)
 
 **🔗** https://github.com/gotalab/cc-sdd  
 **🍴** Fork 282 | **🔄** Updated 2026-10-22  
@@ -552,7 +565,7 @@
 
 ---
 
-## 40. yanliudesign/mono-color-skill (3.8k ⭐)
+## 41. yanliudesign/mono-color-skill (3.8k ⭐)
 
 **🔗** https://github.com/yanliudesign/mono-color-skill  
 **🍴** Fork 120 | **🔄** Updated 2026-09-02  
@@ -564,7 +577,7 @@
 
 ---
 
-## 41. axtonliu/axton-obsidian-visual-skills (3.7k ⭐)
+## 42. axtonliu/axton-obsidian-visual-skills (3.7k ⭐)
 
 **🔗** https://github.com/axtonliu/axton-obsidian-visual-skills  
 **🍴** Fork 331 | **🔄** Updated 2026-06-26  
@@ -576,7 +589,7 @@
 
 ---
 
-## 42. larashero3-dotcom/writing-dna-skill (3.4k ⭐)
+## 43. larashero3-dotcom/writing-dna-skill (3.4k ⭐)
 
 **🔗** https://github.com/larashero3-dotcom/writing-dna-skill  
 **🍴** Fork 313 | **🔄** Updated 2026-11-11  
@@ -588,7 +601,7 @@
 
 ---
 
-## 43. microsoft/skills (3.3k ⭐)
+## 44. microsoft/skills (3.3k ⭐)
 
 **🔗** https://github.com/microsoft/skills  
 **🍴** Fork 387 | **🔄** Updated 2026-12-07  
@@ -600,7 +613,7 @@
 
 ---
 
-## 44. pasky/chrome-cdp-skill (3.3k ⭐)
+## 45. pasky/chrome-cdp-skill (3.3k ⭐)
 
 **🔗** https://github.com/pasky/chrome-cdp-skill  
 **🍴** Fork 205 | **🔄** Updated 2026-06-28  
@@ -612,7 +625,7 @@
 
 ---
 
-## 45. FreedomIntelligence/OpenClaw-Medical-Skills (3.1k ⭐)
+## 46. FreedomIntelligence/OpenClaw-Medical-Skills (3.1k ⭐)
 
 **🔗** https://github.com/FreedomIntelligence/OpenClaw-Medical-Skills  
 **🍴** Fork 426 | **🔄** Updated 2026-07-21  
@@ -624,7 +637,7 @@
 
 ---
 
-## 46. cisco-ai-defense/skill-scanner (2.8k ⭐)
+## 47. cisco-ai-defense/skill-scanner (2.8k ⭐)
 
 **🔗** https://github.com/cisco-ai-defense/skill-scanner  
 **🍴** Fork 356 | **🔄** Updated 2026-12-07  
@@ -636,7 +649,7 @@
 
 ---
 
-## 47. AMAP-ML/SkillClaw (2.8k ⭐)
+## 48. AMAP-ML/SkillClaw (2.8k ⭐)
 
 **🔗** https://github.com/AMAP-ML/SkillClaw  
 **🍴** Fork 283 | **🔄** Updated 2026-10-21  
@@ -648,7 +661,7 @@
 
 ---
 
-## 48. threerocks/hand-drawn-styles (2.8k ⭐)
+## 49. threerocks/hand-drawn-styles (2.8k ⭐)
 
 **🔗** https://github.com/threerocks/hand-drawn-styles  
 **🍴** Fork 297 | **🔄** Updated 2026-12-04  
@@ -660,7 +673,7 @@
 
 ---
 
-## 49. hyhmrright/brooks-lint (1.6k ⭐)
+## 50. hyhmrright/brooks-lint (1.6k ⭐)
 
 **🔗** https://github.com/hyhmrright/brooks-lint  
 **🍴** Fork 77 | **🔄** Updated 2026-12-07  
@@ -672,7 +685,7 @@
 
 ---
 
-## 50. imxv/Pretty-mermaid-skills (1.6k ⭐)
+## 51. imxv/Pretty-mermaid-skills (1.6k ⭐)
 
 **🔗** https://github.com/imxv/Pretty-mermaid-skills  
 **🍴** Fork 79 | **🔄** Updated 2026-08-22  
@@ -684,7 +697,7 @@
 
 ---
 
-## 51. open-gsd/gsd-pi (1.4k ⭐)
+## 52. open-gsd/gsd-pi (1.4k ⭐)
 
 **🔗** https://github.com/open-gsd/gsd-pi  
 **🍴** Fork 124 | **🔄** Updated 2026-12-07  
@@ -696,7 +709,7 @@
 
 ---
 
-## 52. wuji-labs/nopua (1.4k ⭐)
+## 53. wuji-labs/nopua (1.4k ⭐)
 
 **🔗** https://github.com/wuji-labs/nopua  
 **🍴** Fork 51 | **🔄** Updated 2026-09-28  
@@ -708,7 +721,7 @@
 
 ---
 
-## 53. modu-ai/moai-adk (1.3k ⭐)
+## 54. modu-ai/moai-adk (1.3k ⭐)
 
 **🔗** https://github.com/modu-ai/moai-adk  
 **🍴** Fork 223 | **🔄** Updated 2026-12-07  
@@ -720,7 +733,7 @@
 
 ---
 
-## 54. alesha-pro/tools (1.2k ⭐)
+## 55. alesha-pro/tools (1.2k ⭐)
 
 **🔗** https://github.com/alesha-pro/tools  
 **🍴** Fork 160 | **🔄** Updated 2026-11-26  
@@ -732,7 +745,7 @@
 
 ---
 
-## 55. Kappaemme-git/codex-startup-pressure-test-skill (995 ⭐)
+## 56. Kappaemme-git/codex-startup-pressure-test-skill (995 ⭐)
 
 **🔗** https://github.com/Kappaemme-git/codex-startup-pressure-test-skill  
 **🍴** Fork 91 | **🔄** Updated 2026-05-03  
@@ -744,7 +757,7 @@
 
 ---
 
-## 56. warpdotdev/oz-skills (821 ⭐)
+## 57. warpdotdev/oz-skills (821 ⭐)
 
 **🔗** https://github.com/warpdotdev/oz-skills  
 **🍴** Fork 69 | **🔄** Updated 2026-08-15  
@@ -756,7 +769,7 @@
 
 ---
 
-## 57. warpdotdev/common-skills (767 ⭐)
+## 58. warpdotdev/common-skills (767 ⭐)
 
 **🔗** https://github.com/warpdotdev/common-skills  
 **🍴** Fork 54 | **🔄** Updated 2026-12-05  
@@ -768,7 +781,7 @@
 
 ---
 
-## 58. microsoft/Resource2Skill (609 ⭐)
+## 59. microsoft/Resource2Skill (609 ⭐)
 
 **🔗** https://github.com/microsoft/Resource2Skill  
 **🍴** Fork 68 | **🔄** Updated 2026-12-02  
@@ -780,7 +793,7 @@
 
 ---
 
-## 59. zhouwei713/luobo-ppt (549 ⭐)
+## 60. zhouwei713/luobo-ppt (549 ⭐)
 
 **🔗** https://github.com/zhouwei713/luobo-ppt  
 **🍴** Fork 100 | **🔄** Updated 2026-10-22  
@@ -792,7 +805,7 @@
 
 ---
 
-## 60. antvis/chart-visualization-skills (547 ⭐)
+## 61. antvis/chart-visualization-skills (547 ⭐)
 
 **🔗** https://github.com/antvis/chart-visualization-skills  
 **🍴** Fork 40 | **🔄** Updated 2026-12-04  
@@ -804,7 +817,7 @@
 
 ---
 
-## 61. lazypay/Archscribe (394 ⭐)
+## 62. lazypay/Archscribe (394 ⭐)
 
 **🔗** https://github.com/lazypay/Archscribe  
 **🍴** Fork 26 | **🔄** Updated 2026-07-15  
@@ -816,7 +829,7 @@
 
 ---
 
-## 62. almendili/skills (388 ⭐)
+## 63. almendili/skills (388 ⭐)
 
 **🔗** https://github.com/almendili/skills  
 **🍴** Fork 28 | **🔄** Updated 2026-08-18  
@@ -828,7 +841,7 @@
 
 ---
 
-## 63. provencher/codex-skills (278 ⭐)
+## 64. provencher/codex-skills (278 ⭐)
 
 **🔗** https://github.com/provencher/codex-skills  
 **🍴** Fork 14 | **🔄** Updated 2026-07-26  
@@ -840,7 +853,7 @@
 
 ---
 
-## 64. gnipbao/dao-skill (260 ⭐)
+## 65. gnipbao/dao-skill (260 ⭐)
 
 **🔗** https://github.com/gnipbao/dao-skill  
 **🍴** Fork 25 | **🔄** Updated 2026-10-23  
@@ -852,7 +865,7 @@
 
 ---
 
-## 65. liby/dotfiles (155 ⭐)
+## 66. liby/dotfiles (155 ⭐)
 
 **🔗** https://github.com/liby/dotfiles  
 **🍴** Fork 11 | **🔄** Updated 2026-12-07  
@@ -864,7 +877,7 @@
 
 ---
 
-## 66. gnurio/nurijanian-skills (133 ⭐)
+## 67. gnurio/nurijanian-skills (133 ⭐)
 
 **🔗** https://github.com/gnurio/nurijanian-skills  
 **🍴** Fork 10 | **🔄** Updated 2026-08-13  
@@ -876,7 +889,7 @@
 
 ---
 
-## 67. share-skills/pi (107 ⭐)
+## 68. share-skills/pi (107 ⭐)
 
 **🔗** https://github.com/share-skills/pi  
 **🍴** Fork 5 | **🔄** Updated 2026-06-23  
@@ -888,7 +901,7 @@
 
 ---
 
-## 68. MichaelRochonnn/mckinsey-bcg-consulting (96 ⭐)
+## 69. MichaelRochonnn/mckinsey-bcg-consulting (96 ⭐)
 
 **🔗** https://github.com/MichaelRochonnn/mckinsey-bcg-consulting  
 **🍴** Fork 20 | **🔄** Updated 2026-05-14  
@@ -900,7 +913,7 @@
 
 ---
 
-## 69. didixuxu/didi-skills (88 ⭐)
+## 70. didixuxu/didi-skills (88 ⭐)
 
 **🔗** https://github.com/didixuxu/didi-skills  
 **🍴** Fork 9 | **🔄** Updated 2026-05-30  
@@ -912,7 +925,7 @@
 
 ---
 
-## 70. YouMind-OpenLab/skills (82 ⭐)
+## 71. YouMind-OpenLab/skills (82 ⭐)
 
 **🔗** https://github.com/YouMind-OpenLab/skills  
 **🍴** Fork 8 | **🔄** Updated 2026-06-05  
@@ -924,7 +937,7 @@
 
 ---
 
-## 71. howoneai/xiaolin-explainer-packaging (77 ⭐)
+## 72. howoneai/xiaolin-explainer-packaging (77 ⭐)
 
 **🔗** https://github.com/howoneai/xiaolin-explainer-packaging  
 **🍴** Fork 22 | **🔄** Updated 2026-11-13  
@@ -936,7 +949,7 @@
 
 ---
 
-## 72. wind8ai/plan-handoff (1 ⭐)
+## 73. wind8ai/plan-handoff (1 ⭐)
 
 **🔗** https://github.com/wind8ai/plan-handoff  
 **🍴** Fork 0 | **🔄** Updated 2026-09-07  
@@ -967,20 +980,20 @@
 - [darwin-skill](#30-alchaincyfdarwin-skill-72k-) — 达尔文.skill —— 让所有 Skill 自主进化的系统
 - [skills](#31-browser-actskills-65k-) — 浏览器自动化 CLI，为 AI agent 构建，支持多任务并行，突破反爬机制，跨平台人工交接
 - [skills](#33-humanlayerskills-61k-) — HumanLayer 提供的 Claude Code Skills 集合，覆盖 CLAUDE.md 指令优化、React…
-- [cc-sdd](#39-gotalabcc-sdd-38k-) — 将已批准 Spec 转为长周期自主实现的轻量 SDD Harness，以 requirements、design、tas…
-- [skills](#43-microsoftskills-33k-) — Microsoft 官方出品，SDK 用的 Skills、MCP servers、Custom Agents
-- [chrome-cdp-skill](#44-paskychrome-cdp-skill-33k-) — 让 AI agent 直接接管已打开的 Chrome 标签页，CDP 协议实现
-- [skill-scanner](#46-cisco-ai-defenseskill-scanner-28k-) — Cisco 出品，Agent Skills 安全扫描器
-- [brooks-lint](#49-hyhmrrightbrooks-lint-16k-) — 以 12 本经典软件工程著作为依据的 AI 代码评审 Skill，从生产代码与测试套件的衰退风险出发，生成带书籍引用、严…
-- [gsd-pi](#51-open-gsdgsd-pi-14k-) — 基于 Pi coding agent 的 Spec 驱动开发系统，用元提示、上下文工程和 orchestration S…
-- [moai-adk](#53-modu-aimoai-adk-13k-) — 面向 Claude Code 的 Spec 驱动研发 Harness，通过 plan、run、sync 流程、TRUST…
-- [tools](#54-alesha-protools-12k-) — 基于本地多 GPU 推理实践整理的独立工具、ComfyUI 工作流与 Agent Skills 集合，当前覆盖 Mini…
-- [oz-skills](#56-warpdotdevoz-skills-821-) — Warp AI / Oz 的可复用 Agent Skills 精选集：以 .agents/skills/ 下的 Mark…
-- [common-skills](#57-warpdotdevcommon-skills-767-) — Warp 跨仓共享的 Agent Skills 集合，将 Spec 驱动实现、PR 与 CI、代码评审、研究决策和 Sk…
-- [skills](#62-almendiliskills-388-) — 可跨 Claude Code、Codex、Cursor、Gemini CLI 等 Harness 使用的 SKILL.m…
-- [codex-skills](#63-provenchercodex-skills-278-) — 面向 ChatGPT Work 与 Codex 的可复用 Skills 集合；其中 orchestrate Skill …
-- [dao-skill](#64-gnipbaodao-skill-260-) — 从模糊需求出发设计、生成、评估和持续改进 Agent Skill 的元设计器，通过归根、形态选择、Trust Gate、…
-- [dotfiles](#65-libydotfiles-155-) — 同时服务开发者与 coding agent 的个人开发环境配置，包含 Shell、编辑器及 Agent 工作流约定，便于…
+- [cc-sdd](#40-gotalabcc-sdd-38k-) — 将已批准 Spec 转为长周期自主实现的轻量 SDD Harness，以 requirements、design、tas…
+- [skills](#44-microsoftskills-33k-) — Microsoft 官方出品，SDK 用的 Skills、MCP servers、Custom Agents
+- [chrome-cdp-skill](#45-paskychrome-cdp-skill-33k-) — 让 AI agent 直接接管已打开的 Chrome 标签页，CDP 协议实现
+- [skill-scanner](#47-cisco-ai-defenseskill-scanner-28k-) — Cisco 出品，Agent Skills 安全扫描器
+- [brooks-lint](#50-hyhmrrightbrooks-lint-16k-) — 以 12 本经典软件工程著作为依据的 AI 代码评审 Skill，从生产代码与测试套件的衰退风险出发，生成带书籍引用、严…
+- [gsd-pi](#52-open-gsdgsd-pi-14k-) — 基于 Pi coding agent 的 Spec 驱动开发系统，用元提示、上下文工程和 orchestration S…
+- [moai-adk](#54-modu-aimoai-adk-13k-) — 面向 Claude Code 的 Spec 驱动研发 Harness，通过 plan、run、sync 流程、TRUST…
+- [tools](#55-alesha-protools-12k-) — 基于本地多 GPU 推理实践整理的独立工具、ComfyUI 工作流与 Agent Skills 集合，当前覆盖 Mini…
+- [oz-skills](#57-warpdotdevoz-skills-821-) — Warp AI / Oz 的可复用 Agent Skills 精选集：以 .agents/skills/ 下的 Mark…
+- [common-skills](#58-warpdotdevcommon-skills-767-) — Warp 跨仓共享的 Agent Skills 集合，将 Spec 驱动实现、PR 与 CI、代码评审、研究决策和 Sk…
+- [skills](#63-almendiliskills-388-) — 可跨 Claude Code、Codex、Cursor、Gemini CLI 等 Harness 使用的 SKILL.m…
+- [codex-skills](#64-provenchercodex-skills-278-) — 面向 ChatGPT Work 与 Codex 的可复用 Skills 集合；其中 orchestrate Skill …
+- [dao-skill](#65-gnipbaodao-skill-260-) — 从模糊需求出发设计、生成、评估和持续改进 Agent Skill 的元设计器，通过归根、形态选择、Trust Gate、…
+- [dotfiles](#66-libydotfiles-155-) — 同时服务开发者与 coding agent 的个人开发环境配置，包含 Shell、编辑器及 Agent 工作流约定，便于…
 
 ### 🔁 研发流程与 Agent Harness
 
@@ -997,14 +1010,14 @@
 - [superpowers-zh](#25-jnmetacodesuperpowers-zh-87k-) — superpowers 完整汉化 + 6 个中国原创 skills，让 Claude Code、Cursor、Herme…
 - [darwin-skill](#30-alchaincyfdarwin-skill-72k-) — 达尔文.skill —— 让所有 Skill 自主进化的系统
 - [skills](#33-humanlayerskills-61k-) — HumanLayer 提供的 Claude Code Skills 集合，覆盖 CLAUDE.md 指令优化、React…
-- [cc-sdd](#39-gotalabcc-sdd-38k-) — 将已批准 Spec 转为长周期自主实现的轻量 SDD Harness，以 requirements、design、tas…
-- [brooks-lint](#49-hyhmrrightbrooks-lint-16k-) — 以 12 本经典软件工程著作为依据的 AI 代码评审 Skill，从生产代码与测试套件的衰退风险出发，生成带书籍引用、严…
-- [gsd-pi](#51-open-gsdgsd-pi-14k-) — 基于 Pi coding agent 的 Spec 驱动开发系统，用元提示、上下文工程和 orchestration S…
-- [nopua](#52-wuji-labsnopua-14k-) — 用爱解放 AI 潜能的 Skill
-- [moai-adk](#53-modu-aimoai-adk-13k-) — 面向 Claude Code 的 Spec 驱动研发 Harness，通过 plan、run、sync 流程、TRUST…
-- [common-skills](#57-warpdotdevcommon-skills-767-) — Warp 跨仓共享的 Agent Skills 集合，将 Spec 驱动实现、PR 与 CI、代码评审、研究决策和 Sk…
-- [codex-skills](#63-provenchercodex-skills-278-) — 面向 ChatGPT Work 与 Codex 的可复用 Skills 集合；其中 orchestrate Skill …
-- [dao-skill](#64-gnipbaodao-skill-260-) — 从模糊需求出发设计、生成、评估和持续改进 Agent Skill 的元设计器，通过归根、形态选择、Trust Gate、…
+- [cc-sdd](#40-gotalabcc-sdd-38k-) — 将已批准 Spec 转为长周期自主实现的轻量 SDD Harness，以 requirements、design、tas…
+- [brooks-lint](#50-hyhmrrightbrooks-lint-16k-) — 以 12 本经典软件工程著作为依据的 AI 代码评审 Skill，从生产代码与测试套件的衰退风险出发，生成带书籍引用、严…
+- [gsd-pi](#52-open-gsdgsd-pi-14k-) — 基于 Pi coding agent 的 Spec 驱动开发系统，用元提示、上下文工程和 orchestration S…
+- [nopua](#53-wuji-labsnopua-14k-) — 用爱解放 AI 潜能的 Skill
+- [moai-adk](#54-modu-aimoai-adk-13k-) — 面向 Claude Code 的 Spec 驱动研发 Harness，通过 plan、run、sync 流程、TRUST…
+- [common-skills](#58-warpdotdevcommon-skills-767-) — Warp 跨仓共享的 Agent Skills 集合，将 Spec 驱动实现、PR 与 CI、代码评审、研究决策和 Sk…
+- [codex-skills](#64-provenchercodex-skills-278-) — 面向 ChatGPT Work 与 Codex 的可复用 Skills 集合；其中 orchestrate Skill …
+- [dao-skill](#65-gnipbaodao-skill-260-) — 从模糊需求出发设计、生成、评估和持续改进 Agent Skill 的元设计器，通过归根、形态选择、Trust Gate、…
 
 ### 🎨 视觉、UI 与内容设计
 
@@ -1014,16 +1027,17 @@
 - [handraw-style](#26-yang0handraw-style-86k-) — 收录 261 种手绘风格的编号画廊与双语提示词 Skill，用户只需选择编号并提供主题，即可生成风格一致的中英文生图提示…
 - [huashu-art-motion](#27-alchaincyfhuashu-art-motion-84k-) — 面向 Coding Agent 的代码动画 Skill，提供艺术风格配方、解说动画语法和可复用渲染组件
 - [srt-whiteboard-animation](#34-geekleesrt-whiteboard-animation-61k-) — 将 SRT 字幕按叙事顺序转为白板手绘动画的 Skill，通过分区遮罩、连续笔迹和逐步添彩编排场景，并导出 MP4 成片
-- [mono-color-skill](#40-yanliudesignmono-color-skill-38k-) — 单色编辑印刷风格的视觉设计 Skill，用暖色纸张、半调照片、主动留白和克制排版生成具有统一视觉语言的海报与内容图像
-- [axton-obsidian-visual-skills](#41-axtonliuaxton-obsidian-visual-skills-37k-) — Obsidian 可视化 skills，生成 Canvas/Excalidraw/Mermaid 图表
-- [hand-drawn-styles](#48-threerockshand-drawn-styles-28k-) — 工具无关的手绘画风提示词 Skill
-- [Pretty-mermaid-skills](#50-imxvpretty-mermaid-skills-16k-) — 为 AI agent 提供 Mermaid 图表渲染能力的 Skill，支持 SVG 与 ASCII 两种输出格式
-- [tools](#54-alesha-protools-12k-) — 基于本地多 GPU 推理实践整理的独立工具、ComfyUI 工作流与 Agent Skills 集合，当前覆盖 Mini…
-- [luobo-ppt](#59-zhouwei713luobo-ppt-549-) — 生成和美化原生可编辑 PowerPoint 的 Agent Skill
-- [chart-visualization-skills](#60-antvischart-visualization-skills-547-) — AntV 面向 AI coding agent 的图表可视化 Skills，用可复用技能把数据分析结果转成合适的视觉表达…
-- [Archscribe](#61-lazypayarchscribe-394-) — 面向 Codex 与 Claude 的手绘技术图 Skill 和本地渲染器，可从 JSON 生成可编辑 Excalidr…
-- [skills](#62-almendiliskills-388-) — 可跨 Claude Code、Codex、Cursor、Gemini CLI 等 Harness 使用的 SKILL.m…
-- [xiaolin-explainer-packaging](#71-howoneaixiaolin-explainer-packaging-77-) — 面向讲解视频后期包装的 Agent Skill，内含 Remotion 渲染引擎，将已有口播片段与台词组合成图表动画、字…
+- [demolab](#36-google-geminidemolab-51k-) — Gemini 团队整理的 Agent Skills，提供前端设计和多 Agent 研究两项技能
+- [mono-color-skill](#41-yanliudesignmono-color-skill-38k-) — 单色编辑印刷风格的视觉设计 Skill，用暖色纸张、半调照片、主动留白和克制排版生成具有统一视觉语言的海报与内容图像
+- [axton-obsidian-visual-skills](#42-axtonliuaxton-obsidian-visual-skills-37k-) — Obsidian 可视化 skills，生成 Canvas/Excalidraw/Mermaid 图表
+- [hand-drawn-styles](#49-threerockshand-drawn-styles-28k-) — 工具无关的手绘画风提示词 Skill
+- [Pretty-mermaid-skills](#51-imxvpretty-mermaid-skills-16k-) — 为 AI agent 提供 Mermaid 图表渲染能力的 Skill，支持 SVG 与 ASCII 两种输出格式
+- [tools](#55-alesha-protools-12k-) — 基于本地多 GPU 推理实践整理的独立工具、ComfyUI 工作流与 Agent Skills 集合，当前覆盖 Mini…
+- [luobo-ppt](#60-zhouwei713luobo-ppt-549-) — 生成和美化原生可编辑 PowerPoint 的 Agent Skill
+- [chart-visualization-skills](#61-antvischart-visualization-skills-547-) — AntV 面向 AI coding agent 的图表可视化 Skills，用可复用技能把数据分析结果转成合适的视觉表达…
+- [Archscribe](#62-lazypayarchscribe-394-) — 面向 Codex 与 Claude 的手绘技术图 Skill 和本地渲染器，可从 JSON 生成可编辑 Excalidr…
+- [skills](#63-almendiliskills-388-) — 可跨 Claude Code、Codex、Cursor、Gemini CLI 等 Harness 使用的 SKILL.m…
+- [xiaolin-explainer-packaging](#72-howoneaixiaolin-explainer-packaging-77-) — 面向讲解视频后期包装的 Agent Skill，内含 Remotion 渲染引擎，将已有口播片段与台词组合成图表动画、字…
 
 ### 📚 研究、写作与知识管理
 
@@ -1034,13 +1048,14 @@
 - [skills](#19-slavingiaskills-11k-) — 基于 Sahil Lavingia 的《The Minimalist Entrepreneur》理念的 Claude C…
 - [lieflat-less-ai-tone](#21-larashero3-dotcomlieflat-less-ai-tone-10k-) — 基于 283 万字语料统计的去 AI 味写作 Skill，用可复用规则识别并减弱机械化表达
 - [ljg-skills](#29-lijigangljg-skills-79k-) — 个人 skills 集合，涵盖闪卡、学习、论文、写作等中文场景
-- [sepia](#37-nanako0129sepia-41k-) — 面向 Agent Skills 兼容工具的去 AI 化写作技能组，分别支持创作、重写、评审与结构修复，并针对小说叙事和专…
-- [writing-dna-skill](#42-larashero3-dotcomwriting-dna-skill-34k-) — 写作风格蒸馏 Agent Skill，可从样本文本提取可复用的风格特征，并据此复刻目标写作表达
-- [OpenClaw-Medical-Skills](#45-freedomintelligenceopenclaw-medical-skills-31k-) — 最大开源医疗 AI 技能库，专为 OpenClaw 构建
-- [Resource2Skill](#58-microsoftresource2skill-609-) — Microsoft 开源的多模态资源到可执行 Skill 蒸馏框架，把教程视频、文章、代码和参考素材转成可浏览、组合与运…
-- [pi](#67-share-skillspi-107-) — 将《孙子兵法》的策略框架与认知科学结合的 Agent Skills 套件，为 AI 提供分析、决策与行动复盘方法
-- [didi-skills](#69-didixuxudidi-skills-88-) — 面向 Claude Code 的商业与研究 Skills，覆盖竞品分析、市场规模估算和学术论文阅读等结构化工作流
-- [skills](#70-youmind-openlabskills-82-) — YouMind OpenLab 提供的 Claude Code Skills 集合，把 AI 辅助学习、思考与内容创作流…
+- [demolab](#36-google-geminidemolab-51k-) — Gemini 团队整理的 Agent Skills，提供前端设计和多 Agent 研究两项技能
+- [sepia](#38-nanako0129sepia-41k-) — 面向 Agent Skills 兼容工具的去 AI 化写作技能组，分别支持创作、重写、评审与结构修复，并针对小说叙事和专…
+- [writing-dna-skill](#43-larashero3-dotcomwriting-dna-skill-34k-) — 写作风格蒸馏 Agent Skill，可从样本文本提取可复用的风格特征，并据此复刻目标写作表达
+- [OpenClaw-Medical-Skills](#46-freedomintelligenceopenclaw-medical-skills-31k-) — 最大开源医疗 AI 技能库，专为 OpenClaw 构建
+- [Resource2Skill](#59-microsoftresource2skill-609-) — Microsoft 开源的多模态资源到可执行 Skill 蒸馏框架，把教程视频、文章、代码和参考素材转成可浏览、组合与运…
+- [pi](#68-share-skillspi-107-) — 将《孙子兵法》的策略框架与认知科学结合的 Agent Skills 套件，为 AI 提供分析、决策与行动复盘方法
+- [didi-skills](#70-didixuxudidi-skills-88-) — 面向 Claude Code 的商业与研究 Skills，覆盖竞品分析、市场规模估算和学术论文阅读等结构化工作流
+- [skills](#71-youmind-openlabskills-82-) — YouMind OpenLab 提供的 Claude Code Skills 集合，把 AI 辅助学习、思考与内容创作流…
 
 ### 📈 产品、职业与商业
 
@@ -1048,11 +1063,11 @@
 - [patent-disclosure-skill](#15-handsomestweipatent-disclosure-skill-14k-) — 面向中国专利工作的 Agent Skill，从设计文档、代码和附图中梳理专利点，生成交底书、申请材料与可编辑 Word，…
 - [skills](#19-slavingiaskills-11k-) — 基于 Sahil Lavingia 的《The Minimalist Entrepreneur》理念的 Claude C…
 - [Product-Manager-Skills](#28-deanpetersproduct-manager-skills-83k-) — 产品管理技能框架，适配 Claude Code / Cowork / Codex
-- [codex-startup-pressure-test-skill](#55-kappaemme-gitcodex-startup-pressure-test-skill-995-) — Codex 创业点子压力测试 Skill：对 startup idea 做创始人式诊断，输出 verdict、核心假设、…
-- [nurijanian-skills](#66-gnurionurijanian-skills-133-) — 面向产品经理的 Claude Code、Cursor 与 Codex Skills 集合，覆盖 PM 协作教练、技术趋势…
-- [pi](#67-share-skillspi-107-) — 将《孙子兵法》的策略框架与认知科学结合的 Agent Skills 套件，为 AI 提供分析、决策与行动复盘方法
-- [mckinsey-bcg-consulting](#68-michaelrochonnnmckinsey-bcg-consulting-96-) — 基于 McKinsey 与 BCG 方法论整理的 Codex Skill 库，以 hub router 和 75 个子 …
-- [didi-skills](#69-didixuxudidi-skills-88-) — 面向 Claude Code 的商业与研究 Skills，覆盖竞品分析、市场规模估算和学术论文阅读等结构化工作流
+- [codex-startup-pressure-test-skill](#56-kappaemme-gitcodex-startup-pressure-test-skill-995-) — Codex 创业点子压力测试 Skill：对 startup idea 做创始人式诊断，输出 verdict、核心假设、…
+- [nurijanian-skills](#67-gnurionurijanian-skills-133-) — 面向产品经理的 Claude Code、Cursor 与 Codex Skills 集合，覆盖 PM 协作教练、技术趋势…
+- [pi](#68-share-skillspi-107-) — 将《孙子兵法》的策略框架与认知科学结合的 Agent Skills 套件，为 AI 提供分析、决策与行动复盘方法
+- [mckinsey-bcg-consulting](#69-michaelrochonnnmckinsey-bcg-consulting-96-) — 基于 McKinsey 与 BCG 方法论整理的 Codex Skill 库，以 hub router 和 75 个子 …
+- [didi-skills](#70-didixuxudidi-skills-88-) — 面向 Claude Code 的商业与研究 Skills，覆盖竞品分析、市场规模估算和学术论文阅读等结构化工作流
 
 ### 🌐 标准、生态与 Skills 合集
 
@@ -1064,18 +1079,18 @@
 - [ljg-skills](#29-lijigangljg-skills-79k-) — 个人 skills 集合，涵盖闪卡、学习、论文、写作等中文场景
 - [skills](#32-antfuskills-61k-) — Anthony Fu 策展的前端 / Vue 生态 Agent Skills 合集
 - [gemini-skills](#35-google-geminigemini-skills-51k-) — Gemini API、SDK 和 model/agent 交互的 Skills
-- [claude-plugins-community](#36-anthropicsclaude-plugins-community-5k-) — Claude Cowork 与 Claude Code 社区插件 marketplace 的只读镜像，收录经提交、自动安…
-- [Skills](#38-dimillianskills-41k-) — Dimillian 的个人 Codex Skills 集合，Shell 实现
-- [skills](#43-microsoftskills-33k-) — Microsoft 官方出品，SDK 用的 Skills、MCP servers、Custom Agents
-- [skill-scanner](#46-cisco-ai-defenseskill-scanner-28k-) — Cisco 出品，Agent Skills 安全扫描器
-- [SkillClaw](#47-amap-mlskillclaw-28k-) — 从 Agent 的会话记录中提取技能，合并重复条目并将改进后的 Skills 同步给个人或团队使用的多个 Agent
-- [oz-skills](#56-warpdotdevoz-skills-821-) — Warp AI / Oz 的可复用 Agent Skills 精选集：以 .agents/skills/ 下的 Mark…
-- [Resource2Skill](#58-microsoftresource2skill-609-) — Microsoft 开源的多模态资源到可执行 Skill 蒸馏框架，把教程视频、文章、代码和参考素材转成可浏览、组合与运…
-- [skills](#62-almendiliskills-388-) — 可跨 Claude Code、Codex、Cursor、Gemini CLI 等 Harness 使用的 SKILL.m…
-- [codex-skills](#63-provenchercodex-skills-278-) — 面向 ChatGPT Work 与 Codex 的可复用 Skills 集合；其中 orchestrate Skill …
-- [dao-skill](#64-gnipbaodao-skill-260-) — 从模糊需求出发设计、生成、评估和持续改进 Agent Skill 的元设计器，通过归根、形态选择、Trust Gate、…
-- [skills](#70-youmind-openlabskills-82-) — YouMind OpenLab 提供的 Claude Code Skills 集合，把 AI 辅助学习、思考与内容创作流…
-- [plan-handoff](#72-wind8aiplan-handoff-1-) — 将口头方案、Plan Mode 结果或已有设计沉淀为仓库内可追踪、可校验、可跨会话交接的实施计划
+- [claude-plugins-community](#37-anthropicsclaude-plugins-community-5k-) — Claude Cowork 与 Claude Code 社区插件 marketplace 的只读镜像，收录经提交、自动安…
+- [Skills](#39-dimillianskills-41k-) — Dimillian 的个人 Codex Skills 集合，Shell 实现
+- [skills](#44-microsoftskills-33k-) — Microsoft 官方出品，SDK 用的 Skills、MCP servers、Custom Agents
+- [skill-scanner](#47-cisco-ai-defenseskill-scanner-28k-) — Cisco 出品，Agent Skills 安全扫描器
+- [SkillClaw](#48-amap-mlskillclaw-28k-) — 从 Agent 的会话记录中提取技能，合并重复条目并将改进后的 Skills 同步给个人或团队使用的多个 Agent
+- [oz-skills](#57-warpdotdevoz-skills-821-) — Warp AI / Oz 的可复用 Agent Skills 精选集：以 .agents/skills/ 下的 Mark…
+- [Resource2Skill](#59-microsoftresource2skill-609-) — Microsoft 开源的多模态资源到可执行 Skill 蒸馏框架，把教程视频、文章、代码和参考素材转成可浏览、组合与运…
+- [skills](#63-almendiliskills-388-) — 可跨 Claude Code、Codex、Cursor、Gemini CLI 等 Harness 使用的 SKILL.m…
+- [codex-skills](#64-provenchercodex-skills-278-) — 面向 ChatGPT Work 与 Codex 的可复用 Skills 集合；其中 orchestrate Skill …
+- [dao-skill](#65-gnipbaodao-skill-260-) — 从模糊需求出发设计、生成、评估和持续改进 Agent Skill 的元设计器，通过归根、形态选择、Trust Gate、…
+- [skills](#71-youmind-openlabskills-82-) — YouMind OpenLab 提供的 Claude Code Skills 集合，把 AI 辅助学习、思考与内容创作流…
+- [plan-handoff](#73-wind8aiplan-handoff-1-) — 将口头方案、Plan Mode 结果或已有设计沉淀为仓库内可追踪、可校验、可跨会话交接的实施计划
 
 
 ---
