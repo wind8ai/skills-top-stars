@@ -3,7 +3,7 @@
 [中文](./README.md) | **English** · [Overflow](./README.en.overflow.md)
 
 > Curated High-Star Skills Projects on GitHub  
-> Source: [wind8ai skills list](https://github.com/stars/wind8ai/lists/skills) · Updated: 2026-12-08
+> Source: [wind8ai skills list](https://github.com/stars/wind8ai/lists/skills) · Updated: 2026-12-13
 
 ---
 
@@ -11,57 +11,57 @@
 
 <p><a href="https://github.com/mattpocock"><img src="./assets/featured/matt-pocock.png" width="48" height="48" align="left" hspace="5" alt="Matt Pocock"></a>
 <strong>Matt Pocock</strong> — Total TypeScript founder and full-time TypeScript educator; former Vercel developer advocate and XState core contributor.<br>
-<a href="https://github.com/mattpocock/skills"><strong>mattpocock/skills</strong></a> · <strong>342k ⭐</strong><br clear="left"></p>
+<a href="https://github.com/mattpocock/skills"><strong>mattpocock/skills</strong></a> · <strong>346k ⭐</strong><br clear="left"></p>
 <p><a href="https://github.com/poteto"><img src="./assets/featured/lauren-tan.png" width="48" height="48" align="left" hspace="5" alt="Lauren Tan"></a>
 <strong>Lauren Tan</strong> — Grok Bot engineer at SpaceXAI and React Compiler core team member; maintains pstack in Cursor&#x27;s official plugin collection.<br>
-<a href="https://github.com/cursor/plugins/tree/main/pstack"><strong>pstack →</strong></a> · <a href="https://github.com/cursor/plugins">cursor/plugins</a> · <strong>22k ⭐</strong><br clear="left"></p>
+<a href="https://github.com/cursor/plugins/tree/main/pstack"><strong>pstack →</strong></a> · <a href="https://github.com/cursor/plugins">cursor/plugins</a> · <strong>24k ⭐</strong><br clear="left"></p>
 <p><a href="https://github.com/affaan-m"><img src="./assets/featured/affaan-mustafa.png" width="48" height="48" align="left" hspace="5" alt="Affaan Mustafa"></a>
 <strong>Affaan Mustafa</strong> — Creator of ECC, focused on agent engineering, workflow optimization, and security.<br>
-<a href="https://github.com/affaan-m/ECC"><strong>affaan-m/ECC</strong></a> · <strong>319k ⭐</strong><br clear="left"></p>
+<a href="https://github.com/affaan-m/ECC"><strong>affaan-m/ECC</strong></a> · <strong>322k ⭐</strong><br clear="left"></p>
 
 ---
 
 ## Contents
 
-01. [mattpocock/skills (342k ⭐)](#1-mattpocockskills-342k-)
-02. [obra/superpowers (335k ⭐)](#2-obrasuperpowers-335k-)
-03. [affaan-m/ECC (319k ⭐)](#3-affaan-mecc-319k-)
-04. [multica-ai/andrej-karpathy-skills (239k ⭐)](#4-multica-aiandrej-karpathy-skills-239k-)
-05. [DietrichGebert/ponytail (207k ⭐)](#5-dietrichgebertponytail-207k-)
-06. [anthropics/skills (206k ⭐)](#6-anthropicsskills-206k-)
+01. [mattpocock/skills (346k ⭐)](#1-mattpocockskills-346k-)
+02. [obra/superpowers (337k ⭐)](#2-obrasuperpowers-337k-)
+03. [affaan-m/ECC (322k ⭐)](#3-affaan-mecc-322k-)
+04. [multica-ai/andrej-karpathy-skills (241k ⭐)](#4-multica-aiandrej-karpathy-skills-241k-)
+05. [DietrichGebert/ponytail (211k ⭐)](#5-dietrichgebertponytail-211k-)
+06. [anthropics/skills (208k ⭐)](#6-anthropicsskills-208k-)
 07. [msitarzewski/agency-agents (174k ⭐)](#7-msitarzewskiagency-agents-174k-)
-08. [nextlevelbuilder/ui-ux-pro-max-skill (161k ⭐)](#8-nextlevelbuilderui-ux-pro-max-skill-161k-)
-09. [garrytan/gstack (143k ⭐)](#9-garrytangstack-143k-)
-10. [Leonxlnx/taste-skill (127k ⭐)](#10-leonxlnxtaste-skill-127k-)
-11. [JuliusBrussee/caveman (125k ⭐)](#11-juliusbrusseecaveman-125k-)
-12. [pbakaus/impeccable (124k ⭐)](#12-pbakausimpeccable-124k-)
-13. [addyosmani/agent-skills (123k ⭐)](#13-addyosmaniagent-skills-123k-)
-14. [tt-a1i/archify (106k ⭐)](#14-tt-a1iarchify-106k-)
-15. [career-ops-hq/career-ops (87k ⭐)](#15-career-ops-hqcareer-ops-87k-)
-16. [cloudflare/security-audit-skill (83k ⭐)](#16-cloudflaresecurity-audit-skill-83k-)
-17. [mvanhorn/last30days-skill (82k ⭐)](#17-mvanhornlast30days-skill-82k-)
-18. [ComposioHQ/awesome-claude-skills (81k ⭐)](#18-composiohqawesome-claude-skills-81k-)
-19. [cathrynlavery/diagram-design (80k ⭐)](#19-cathrynlaverydiagram-design-80k-)
-20. [blader/humanizer (78k ⭐)](#20-bladerhumanizer-78k-)
-21. [Nutlope/hallmark (68k ⭐)](#21-nutlopehallmark-68k-)
-22. [coreyhaines31/marketingskills (65k ⭐)](#22-coreyhaines31marketingskills-65k-)
-23. [emilkowalski/skills (64k ⭐)](#23-emilkowalskiskills-64k-)
-24. [Imbad0202/academic-research-skills (60k ⭐)](#24-imbad0202academic-research-skills-60k-)
+08. [nextlevelbuilder/ui-ux-pro-max-skill (163k ⭐)](#8-nextlevelbuilderui-ux-pro-max-skill-163k-)
+09. [garrytan/gstack (144k ⭐)](#9-garrytangstack-144k-)
+10. [Leonxlnx/taste-skill (129k ⭐)](#10-leonxlnxtaste-skill-129k-)
+11. [JuliusBrussee/caveman (126k ⭐)](#11-juliusbrusseecaveman-126k-)
+12. [pbakaus/impeccable (126k ⭐)](#12-pbakausimpeccable-126k-)
+13. [addyosmani/agent-skills (124k ⭐)](#13-addyosmaniagent-skills-124k-)
+14. [tt-a1i/archify (109k ⭐)](#14-tt-a1iarchify-109k-)
+15. [career-ops-hq/career-ops (88k ⭐)](#15-career-ops-hqcareer-ops-88k-)
+16. [cloudflare/security-audit-skill (86k ⭐)](#16-cloudflaresecurity-audit-skill-86k-)
+17. [mvanhorn/last30days-skill (84k ⭐)](#17-mvanhornlast30days-skill-84k-)
+18. [cathrynlavery/diagram-design (82k ⭐)](#18-cathrynlaverydiagram-design-82k-)
+19. [ComposioHQ/awesome-claude-skills (82k ⭐)](#19-composiohqawesome-claude-skills-82k-)
+20. [blader/humanizer (80k ⭐)](#20-bladerhumanizer-80k-)
+21. [Nutlope/hallmark (70k ⭐)](#21-nutlopehallmark-70k-)
+22. [coreyhaines31/marketingskills (66k ⭐)](#22-coreyhaines31marketingskills-66k-)
+23. [emilkowalski/skills (65k ⭐)](#23-emilkowalskiskills-65k-)
+24. [Imbad0202/academic-research-skills (61k ⭐)](#24-imbad0202academic-research-skills-61k-)
 25. [K-Dense-AI/scientific-agent-skills (60k ⭐)](#25-k-dense-aiscientific-agent-skills-60k-)
 26. [hesreallyhim/awesome-claude-code (60k ⭐)](#26-hesreallyhimawesome-claude-code-60k-)
-27. [kepano/obsidian-skills (57k ⭐)](#27-kepanoobsidian-skills-57k-)
+27. [kepano/obsidian-skills (58k ⭐)](#27-kepanoobsidian-skills-58k-)
 28. [VoltAgent/awesome-openclaw-skills (54k ⭐)](#28-voltagentawesome-openclaw-skills-54k-)
-29. [anthropics/claude-plugins-official (49k ⭐)](#29-anthropicsclaude-plugins-official-49k-)
+29. [anthropics/claude-plugins-official (50k ⭐)](#29-anthropicsclaude-plugins-official-50k-)
 30. [zhaoxuya520/reverse-skill (46k ⭐)](#30-zhaoxuya520reverse-skill-46k-)
 31. [vercel-labs/skills (43k ⭐)](#31-vercel-labsskills-43k-)
 32. [virgiliojr94/book-to-skill (40k ⭐)](#32-virgiliojr94book-to-skill-40k-)
 33. [anthropics/knowledge-work-plugins (38k ⭐)](#33-anthropicsknowledge-work-plugins-38k-)
 34. [mukul975/Anthropic-Cybersecurity-Skills (37k ⭐)](#34-mukul975anthropic-cybersecurity-skills-37k-)
-35. [freestylefly/awesome-gpt-image-2 (36k ⭐)](#35-freestyleflyawesome-gpt-image-2-36k-)
+35. [freestylefly/awesome-gpt-image-2 (37k ⭐)](#35-freestyleflyawesome-gpt-image-2-37k-)
 36. [vercel-labs/agent-skills (36k ⭐)](#36-vercel-labsagent-skills-36k-)
-37. [alirezarezvani/claude-skills (31k ⭐)](#37-alirezarezvaniclaude-skills-31k-)
-38. [wheresryan22/anatomy (31k ⭐)](#38-wheresryan22anatomy-31k-)
-39. [openai/skills (29k ⭐)](#39-openaiskills-29k-)
+37. [wheresryan22/anatomy (31k ⭐)](#37-wheresryan22anatomy-31k-)
+38. [alirezarezvani/claude-skills (31k ⭐)](#38-alirezarezvaniclaude-skills-31k-)
+39. [openai/skills (30k ⭐)](#39-openaiskills-30k-)
 40. [phuryn/pm-skills (29k ⭐)](#40-phurynpm-skills-29k-)
 41. [JimLiu/baoyu-skills (28k ⭐)](#41-jimliubaoyu-skills-28k-)
 42. [agentskills/agentskills (28k ⭐)](#42-agentskillsagentskills-28k-)
@@ -70,10 +70,10 @@
 
 ---
 
-## 1. mattpocock/skills (342k ⭐)
+## 1. mattpocock/skills (346k ⭐)
 
 **🔗** https://github.com/mattpocock/skills  
-**🍴** Forks 29k | **🔄** Updated 2026-12-07  
+**🍴** Forks 29k | **🔄** Updated 2026-12-12  
 **👤** Matt Pocock — Well-known TypeScript education KOL, founder of Total TypeScript, former Vercel / Stately engineer
 
 > Matt Pocock's personal skills directory, curated directly from his .claude directory. For real engineers. Shell implementation.
@@ -82,10 +82,10 @@
 
 ---
 
-## 2. obra/superpowers (335k ⭐)
+## 2. obra/superpowers (337k ⭐)
 
 **🔗** https://github.com/obra/superpowers  
-**🍴** Forks 30k | **🔄** Updated 2026-12-08  
+**🍴** Forks 30k | **🔄** Updated 2026-12-12  
 **👤** Jesse Vincent — Founder of Keyboardio (renowned open-source mechanical keyboard company), veteran open-source contributor
 
 > A complete coding agent software development methodology and skill framework. Rather than jumping straight into code, it guides you through clarifying goals, deriving specs, and driving development workflows with subagents. Emphasizes TDD, YAGNI, and DRY principles, enabling Claude to work autonomously for hours without deviating from the plan.
@@ -94,10 +94,10 @@
 
 ---
 
-## 3. affaan-m/ECC (319k ⭐)
+## 3. affaan-m/ECC (322k ⭐)
 
 **🔗** https://github.com/affaan-m/ECC  
-**🍴** Forks 47k | **🔄** Updated 2026-12-07  
+**🍴** Forks 47k | **🔄** Updated 2026-12-10  
 **👤** Affaan Mustafa — creator of the ECC open-source agent-engineering system
 
 > Engineering optimization system for coding agents including Claude Code, Codex, OpenCode, and Cursor, combining skills for API design, coding standards, testing, security, research, and content work with instincts, memory, and validation loops.
@@ -106,7 +106,7 @@
 
 ---
 
-## 4. multica-ai/andrej-karpathy-skills (239k ⭐)
+## 4. multica-ai/andrej-karpathy-skills (241k ⭐)
 
 **🔗** https://github.com/multica-ai/andrej-karpathy-skills  
 **🍴** Forks 24k | **🔄** Updated 2026-04-20  
@@ -118,10 +118,10 @@
 
 ---
 
-## 5. DietrichGebert/ponytail (207k ⭐)
+## 5. DietrichGebert/ponytail (211k ⭐)
 
 **🔗** https://github.com/DietrichGebert/ponytail  
-**🍴** Forks 12k | **🔄** Updated 2026-11-22  
+**🍴** Forks 13k | **🔄** Updated 2026-12-13  
 **👤** DietrichGebert — creator of Ponytail, the lazy senior dev skill for 16+ AI agents
 
 > Makes your AI agent think like the laziest senior dev in the room — the best code is the code you never wrote.
@@ -130,7 +130,7 @@
 
 ---
 
-## 6. anthropics/skills (206k ⭐)
+## 6. anthropics/skills (208k ⭐)
 
 **🔗** https://github.com/anthropics/skills  
 **🍴** Forks 24k | **🔄** Updated 2026-12-04  
@@ -145,7 +145,7 @@
 ## 7. msitarzewski/agency-agents (174k ⭐)
 
 **🔗** https://github.com/msitarzewski/agency-agents  
-**🍴** Forks 28k | **🔄** Updated 2026-12-03  
+**🍴** Forks 29k | **🔄** Updated 2026-12-03  
 **👤** Michael Sitarzewski — creator of Agency Agents
 
 > An English-language collection of AI specialist roles for engineering, design, product, and marketing. Each Markdown file defines a role’s responsibilities, workflow, and deliverables for tools such as Claude Code, Codex, and Cursor.
@@ -154,10 +154,10 @@
 
 ---
 
-## 8. nextlevelbuilder/ui-ux-pro-max-skill (161k ⭐)
+## 8. nextlevelbuilder/ui-ux-pro-max-skill (163k ⭐)
 
 **🔗** https://github.com/nextlevelbuilder/ui-ux-pro-max-skill  
-**🍴** Forks 17k | **🔄** Updated 2026-12-07  
+**🍴** Forks 17k | **🔄** Updated 2026-12-12  
 **👤** Next Level Builder — creator of UI UX Pro Max Skill with 161 design reasoning rules and 67 UI styles
 
 > An AI Skill that provides design intelligence for building professional UI/UX across multiple platforms.
@@ -166,10 +166,10 @@
 
 ---
 
-## 9. garrytan/gstack (143k ⭐)
+## 9. garrytan/gstack (144k ⭐)
 
 **🔗** https://github.com/garrytan/gstack  
-**🍴** Forks 21k | **🔄** Updated 2026-12-08  
+**🍴** Forks 21k | **🔄** Updated 2026-12-13  
 **👤** Garry Tan — creator of gstack
 
 > Skills and slash commands for coding agents covering product review, architecture, code review, browser testing, and release workflows.
@@ -178,10 +178,10 @@
 
 ---
 
-## 10. Leonxlnx/taste-skill (127k ⭐)
+## 10. Leonxlnx/taste-skill (129k ⭐)
 
 **🔗** https://github.com/Leonxlnx/taste-skill  
-**🍴** Forks 8.6k | **🔄** Updated 2026-12-04  
+**🍴** Forks 8.7k | **🔄** Updated 2026-12-13  
 **👤** Leon Lin — Founder of Taste Skill, focused on frontend design taste for AI coding agents
 
 > Open-source design taste skill that gives Cursor, Codex, Claude Code, Devin, and other AI coding agents better layout, typography, spacing, hierarchy, motion, and overall design direction — reducing generic, bland AI output.
@@ -190,10 +190,10 @@
 
 ---
 
-## 11. JuliusBrussee/caveman (125k ⭐)
+## 11. JuliusBrussee/caveman (126k ⭐)
 
 **🔗** https://github.com/JuliusBrussee/caveman  
-**🍴** Forks 7.4k | **🔄** Updated 2026-12-07  
+**🍴** Forks 7.4k | **🔄** Updated 2026-12-08  
 **👤** Julius Brussee — creator of the caveman token-saving Claude Code skill
 
 > Claude Code skill that cuts token usage with caveman-style minimal phrasing — why use many token when few token do trick.
@@ -202,10 +202,10 @@
 
 ---
 
-## 12. pbakaus/impeccable (124k ⭐)
+## 12. pbakaus/impeccable (126k ⭐)
 
 **🔗** https://github.com/pbakaus/impeccable  
-**🍴** Forks 7.5k | **🔄** Updated 2026-12-08  
+**🍴** Forks 7.7k | **🔄** Updated 2026-12-13  
 **👤** Paul Bakaus — creative technologist and creator of jQuery UI and Impeccable
 
 > Frontend-design guidance and quality tools for AI coding agents. Combines design commands, live browser iteration, and deterministic checks for interface planning, critique, animation, typography, and final polish.
@@ -214,7 +214,7 @@
 
 ---
 
-## 13. addyosmani/agent-skills (123k ⭐)
+## 13. addyosmani/agent-skills (124k ⭐)
 
 **🔗** https://github.com/addyosmani/agent-skills  
 **🍴** Forks 13k | **🔄** Updated 2026-12-03  
@@ -226,10 +226,10 @@
 
 ---
 
-## 14. tt-a1i/archify (106k ⭐)
+## 14. tt-a1i/archify (109k ⭐)
 
 **🔗** https://github.com/tt-a1i/archify  
-**🍴** Forks 7.3k | **🔄** Updated 2026-12-08  
+**🍴** Forks 7.5k | **🔄** Updated 2026-12-13  
 **👤** tt-a1i — creator of the Archify verifiable architecture-diagram skill
 
 > Agent skill that turns codebases or system descriptions into verifiable interactive system maps, using typed JSON IR and deterministic checks to generate self-contained HTML plus PNG, SVG, WebM, and share-card exports.
@@ -238,10 +238,10 @@
 
 ---
 
-## 15. career-ops-hq/career-ops (87k ⭐)
+## 15. career-ops-hq/career-ops (88k ⭐)
 
 **🔗** https://github.com/career-ops-hq/career-ops  
-**🍴** Forks 16k | **🔄** Updated 2026-12-08  
+**🍴** Forks 16k | **🔄** Updated 2026-12-13  
 **👤** Santiago Fernández de Valderrama — Applied AI Operator, 16+ years production experience, scaled and sold phone repair business with 90% AI self-service
 
 > AI-powered job search system built on Claude Code. 14 skill modes, Go dashboard, PDF generation, batch processing. 631 evaluations, HITL design.
@@ -250,10 +250,10 @@
 
 ---
 
-## 16. cloudflare/security-audit-skill (83k ⭐)
+## 16. cloudflare/security-audit-skill (86k ⭐)
 
 **🔗** https://github.com/cloudflare/security-audit-skill  
-**🍴** Forks 5.7k | **🔄** Updated 2026-09-14  
+**🍴** Forks 6.2k | **🔄** Updated 2026-12-09  
 **👤** Cloudflare — team maintaining security-audit-skill and vulnerability-discovery workflows
 
 > Cloudflare's code-security audit skill coordinates isolated agents through reconnaissance, coverage-led investigation, candidate validation, and independent verification. Separates confirmed, unresolved, and rejected findings and generates reports from structured evidence.
@@ -262,10 +262,10 @@
 
 ---
 
-## 17. mvanhorn/last30days-skill (82k ⭐)
+## 17. mvanhorn/last30days-skill (84k ⭐)
 
 **🔗** https://github.com/mvanhorn/last30days-skill  
-**🍴** Forks 7.5k | **🔄** Updated 2026-12-07  
+**🍴** Forks 7.6k | **🔄** Updated 2026-12-13  
 **👤** Matt Van Horn (mvanhorn) — Serial entrepreneur, co-founder of Lyft's predecessor company, co-founder of June (smart oven, acquired by Weber)
 
 > AI agent research skill that searches any topic across Reddit, X, YouTube, Hacker News, Polymarket, and the web, then synthesizes a grounded summary report with verifiable sources.
@@ -274,7 +274,19 @@
 
 ---
 
-## 18. ComposioHQ/awesome-claude-skills (81k ⭐)
+## 18. cathrynlavery/diagram-design (82k ⭐)
+
+**🔗** https://github.com/cathrynlavery/diagram-design  
+**🍴** Forks 5.6k | **🔄** Updated 2026-12-13  
+**👤** Cathryn Lavery — founder of BestSelf.co and creator of diagram-design
+
+> Editorial diagram-design skill for Claude Code, Codex, and Pi, providing 38 architecture, process, data, and strategy diagram types as self-contained HTML and SVG with brand adaptation and optional motion.
+
+**Matched Capabilities**: 🤖 Agent Integration · 📦 Skills Collection
+
+---
+
+## 19. ComposioHQ/awesome-claude-skills (82k ⭐)
 
 **🔗** https://github.com/ComposioHQ/awesome-claude-skills  
 **🍴** Forks 10k | **🔄** Updated 2026-09-18  
@@ -286,22 +298,10 @@
 
 ---
 
-## 19. cathrynlavery/diagram-design (80k ⭐)
-
-**🔗** https://github.com/cathrynlavery/diagram-design  
-**🍴** Forks 5.6k | **🔄** Updated 2026-12-07  
-**👤** Cathryn Lavery — founder of BestSelf.co and creator of diagram-design
-
-> Editorial diagram-design skill for Claude Code, Codex, and Pi, providing 38 architecture, process, data, and strategy diagram types as self-contained HTML and SVG with brand adaptation and optional motion.
-
-**Matched Capabilities**: 🤖 Agent Integration · 📦 Skills Collection
-
----
-
-## 20. blader/humanizer (78k ⭐)
+## 20. blader/humanizer (80k ⭐)
 
 **🔗** https://github.com/blader/humanizer  
-**🍴** Forks 6.2k | **🔄** Updated 2026-11-19  
+**🍴** Forks 6.3k | **🔄** Updated 2026-12-13  
 **👤** blader — maintainer of the Humanizer text-editing skill
 
 > A text-editing skill for revising common AI-writing patterns. Uses Wikipedia's guide to signs of AI writing to improve wording and rhythm while preserving meaning, with support for Claude Code, Codex, and other agents.
@@ -310,10 +310,10 @@
 
 ---
 
-## 21. Nutlope/hallmark (68k ⭐)
+## 21. Nutlope/hallmark (70k ⭐)
 
 **🔗** https://github.com/Nutlope/hallmark  
-**🍴** Forks 3.8k | **🔄** Updated 2026-11-11  
+**🍴** Forks 4k | **🔄** Updated 2026-11-11  
 **👤** Hassan El Mghari (Nutlope) — creator of Hallmark and AI developer tools
 
 > Anti-AI-slop design skill for Claude Code, Cursor, and Codex, providing visual constraints that help agents create more distinctive frontend experiences.
@@ -322,10 +322,10 @@
 
 ---
 
-## 22. coreyhaines31/marketingskills (65k ⭐)
+## 22. coreyhaines31/marketingskills (66k ⭐)
 
 **🔗** https://github.com/coreyhaines31/marketingskills  
-**🍴** Forks 9.7k | **🔄** Updated 2026-12-06  
+**🍴** Forks 9.8k | **🔄** Updated 2026-12-11  
 **👤** Corey Haines — marketer, developer, founder, and creator of Marketing Skills
 
 > A collection of agent skills for technical marketers and founders. Covers conversion optimization, copywriting, SEO, analytics, and growth workflows linked by shared product-marketing context.
@@ -334,10 +334,10 @@
 
 ---
 
-## 23. emilkowalski/skills (64k ⭐)
+## 23. emilkowalski/skills (65k ⭐)
 
 **🔗** https://github.com/emilkowalski/skills  
-**🍴** Forks 3.8k | **🔄** Updated 2026-12-02  
+**🍴** Forks 3.9k | **🔄** Updated 2026-12-10  
 **👤** Emil Kowalski — design engineer and author of skills for design and engineering workflows
 
 > Agent skills for designers and engineers covering animation design for web, Expo, and Apple platforms, interaction reviews, UI-library selection, prototyping, and Swift implementation.
@@ -346,10 +346,10 @@
 
 ---
 
-## 24. Imbad0202/academic-research-skills (60k ⭐)
+## 24. Imbad0202/academic-research-skills (61k ⭐)
 
 **🔗** https://github.com/Imbad0202/academic-research-skills  
-**🍴** Forks 4.5k | **🔄** Updated 2026-12-08  
+**🍴** Forks 4.6k | **🔄** Updated 2026-12-13  
 **👤** Edward Cheng-I Wu (Imbad0202) — Independent developer, focused on integrating academic research with AI workflows
 
 > Academic research Skills for Claude Code: Research → Writing → Review → Revision → Finalization, covering the complete academic paper workflow.
@@ -361,7 +361,7 @@
 ## 25. K-Dense-AI/scientific-agent-skills (60k ⭐)
 
 **🔗** https://github.com/K-Dense-AI/scientific-agent-skills  
-**🍴** Forks 5.2k | **🔄** Updated 2026-12-07  
+**🍴** Forks 5.3k | **🔄** Updated 2026-12-07  
 **👤** K-Dense — team developing scientific-agent tools and Scientific Agent Skills
 
 > K-Dense's collection of scientific-research agent skills for scientific computing, specialized databases, data analysis, and scholarly communication. Packages tool conventions and validation steps into reusable workflows for hosts supporting the Agent Skills standard.
@@ -373,7 +373,7 @@
 ## 26. hesreallyhim/awesome-claude-code (60k ⭐)
 
 **🔗** https://github.com/hesreallyhim/awesome-claude-code  
-**🍴** Forks 5.1k | **🔄** Updated 2026-12-08  
+**🍴** Forks 5.1k | **🔄** Updated 2026-12-13  
 **👤** hesreallyhim — Well-known community curator, focused on Claude Code ecosystem resource aggregation
 
 > Curated Claude Code Skills, Hooks, Slash Commands, Agent Orchestrators, apps, and plugins list. The most comprehensive community-curated resource covering the Claude Code ecosystem.
@@ -382,10 +382,10 @@
 
 ---
 
-## 27. kepano/obsidian-skills (57k ⭐)
+## 27. kepano/obsidian-skills (58k ⭐)
 
 **🔗** https://github.com/kepano/obsidian-skills  
-**🍴** Forks 4k | **🔄** Updated 2026-11-26  
+**🍴** Forks 4.1k | **🔄** Updated 2026-11-26  
 **👤** Steph Ango (kepano) — CEO of Obsidian, advocate of minimalist design philosophy
 
 > Agent Skills for Obsidian that teach your agent how to use Markdown, Bases, JSON Canvas, and CLI.
@@ -397,7 +397,7 @@
 ## 28. VoltAgent/awesome-openclaw-skills (54k ⭐)
 
 **🔗** https://github.com/VoltAgent/awesome-openclaw-skills  
-**🍴** Forks 5.1k | **🔄** Updated 2026-11-29  
+**🍴** Forks 5.1k | **🔄** Updated 2026-12-13  
 **👤** VoltAgent — Deep participant in the OpenClaw ecosystem, community maintainer of Skills Registry
 
 > Comprehensive OpenClaw Skills directory. Curated and categorized 5400+ skills from the official Skills Registry — the most complete OpenClaw skill library available.
@@ -406,10 +406,10 @@
 
 ---
 
-## 29. anthropics/claude-plugins-official (49k ⭐)
+## 29. anthropics/claude-plugins-official (50k ⭐)
 
 **🔗** https://github.com/anthropics/claude-plugins-official  
-**🍴** Forks 5.2k | **🔄** Updated 2026-12-08  
+**🍴** Forks 5.3k | **🔄** Updated 2026-12-13  
 **👤** Anthropic Official Team — High-quality plugin directory maintained by the company behind Claude
 
 > Anthropic's official curated directory of high-quality Claude Code Plugins.
@@ -421,7 +421,7 @@
 ## 30. zhaoxuya520/reverse-skill (46k ⭐)
 
 **🔗** https://github.com/zhaoxuya520/reverse-skill  
-**🍴** Forks 6.9k | **🔄** Updated 2026-11-14  
+**🍴** Forks 7k | **🔄** Updated 2026-11-14  
 **👤** ZhaoXu (zhaoxuya520) — creator of the reverse-skill cybersecurity skill router
 
 > Agent skill router for authorized reverse engineering, penetration testing, and security research, selecting repeatable methods and tools for APKs, binaries, frontend encryption, PCAPs, and related scenarios.
@@ -433,7 +433,7 @@
 ## 31. vercel-labs/skills (43k ⭐)
 
 **🔗** https://github.com/vercel-labs/skills  
-**🍴** Forks 3.8k | **🔄** Updated 2026-12-07  
+**🍴** Forks 3.9k | **🔄** Updated 2026-12-11  
 **👤** Vercel Labs — Vercel's official lab, publisher of the `npx skills` tool
 
 > `npx skills` tool — open-source agent skills CLI. Quickly discover, install, and manage agent skills.
@@ -445,7 +445,7 @@
 ## 32. virgiliojr94/book-to-skill (40k ⭐)
 
 **🔗** https://github.com/virgiliojr94/book-to-skill  
-**🍴** Forks 4.3k | **🔄** Updated 2026-12-06  
+**🍴** Forks 4.3k | **🔄** Updated 2026-12-09  
 **👤** Virgilio Junior — SRE at Stone/Pagar.me and author of book-to-skill
 
 > >>>>>> 38aa891 (chore: update skills-top-stars 2026-07-08)
@@ -457,7 +457,7 @@
 ## 33. anthropics/knowledge-work-plugins (38k ⭐)
 
 **🔗** https://github.com/anthropics/knowledge-work-plugins  
-**🍴** Forks 4.2k | **🔄** Updated 2026-12-08  
+**🍴** Forks 4.3k | **🔄** Updated 2026-12-11  
 **👤** Anthropic — team behind Knowledge Work Plugins
 
 > Anthropic's open-source plugins for knowledge workers, combining skills, MCP connectors, and commands for product, sales, marketing, finance, legal, data, and research workflows in Claude Cowork and Claude Code, with team-specific customization.
@@ -469,7 +469,7 @@
 ## 34. mukul975/Anthropic-Cybersecurity-Skills (37k ⭐)
 
 **🔗** https://github.com/mukul975/Anthropic-Cybersecurity-Skills  
-**🍴** Forks 4.6k | **🔄** Updated 2026-08-31  
+**🍴** Forks 4.6k | **🔄** Updated 2026-12-10  
 **👤** Mahipal (mukul975) — cybersecurity and AI-security researcher; creator of Anthropic Cybersecurity Skills
 
 > Community cybersecurity skills library for AI agents, following the agentskills.io standard across security operations, forensics, threat hunting, authorized penetration testing, and AI security, with mappings to frameworks such as MITRE ATT&CK and NIST CSF; not affiliated with Anthropic.
@@ -478,10 +478,10 @@
 
 ---
 
-## 35. freestylefly/awesome-gpt-image-2 (36k ⭐)
+## 35. freestylefly/awesome-gpt-image-2 (37k ⭐)
 
 **🔗** https://github.com/freestylefly/awesome-gpt-image-2  
-**🍴** Forks 3.4k | **🔄** Updated 2026-12-07  
+**🍴** Forks 3.5k | **🔄** Updated 2026-12-07  
 **👤** Cang He (freestylefly) — WeSight founder, Microsoft MVP, and creator of awesome-gpt-image-2
 
 > Prompt-as-Code engine, case library, and agent skill for GPT-Image-2, turning reverse-engineered image-generation examples into structured prompt protocols and reusable production templates for gallery search, automation, and batch generation.
@@ -493,7 +493,7 @@
 ## 36. vercel-labs/agent-skills (36k ⭐)
 
 **🔗** https://github.com/vercel-labs/agent-skills  
-**🍴** Forks 3.1k | **🔄** Updated 2026-11-20  
+**🍴** Forks 3.1k | **🔄** Updated 2026-12-11  
 **👤** Vercel Labs — Vercel's official lab, leading frontend infrastructure company
 
 > Vercel's official agent skills collection. Provides agent extension capabilities for the Vercel platform. JavaScript implementation.
@@ -502,7 +502,19 @@
 
 ---
 
-## 37. alirezarezvani/claude-skills (31k ⭐)
+## 37. wheresryan22/anatomy (31k ⭐)
+
+**🔗** https://github.com/wheresryan22/anatomy  
+**🍴** Forks 2.7k | **🔄** Updated 2026-10-18  
+**👤** wheresryan22 — creator of the Anatomy interactive-visualization skill
+
+> A visualization skill that explains technical concepts through interactive physical metaphors. Builds SVG, WebGL, and 3D figures whose motion and readouts share a small underlying model, with tools for visual inspection.
+
+**Matched Capabilities**: 🎨 Visual Design · 🤖 Agent Integration · ⚡ Local-First
+
+---
+
+## 38. alirezarezvani/claude-skills (31k ⭐)
 
 **🔗** https://github.com/alirezarezvani/claude-skills  
 **🍴** Forks 4.3k | **🔄** Updated 2026-12-05  
@@ -514,19 +526,7 @@
 
 ---
 
-## 38. wheresryan22/anatomy (31k ⭐)
-
-**🔗** https://github.com/wheresryan22/anatomy  
-**🍴** Forks 2.6k | **🔄** Updated 2026-10-18  
-**👤** wheresryan22 — creator of the Anatomy interactive-visualization skill
-
-> A visualization skill that explains technical concepts through interactive physical metaphors. Builds SVG, WebGL, and 3D figures whose motion and readouts share a small underlying model, with tools for visual inspection.
-
-**Matched Capabilities**: 🎨 Visual Design · 🤖 Agent Integration · ⚡ Local-First
-
----
-
-## 39. openai/skills (29k ⭐)
+## 39. openai/skills (30k ⭐)
 
 **🔗** https://github.com/openai/skills  
 **🍴** Forks 2.1k | **🔄** Updated 2026-10-28  
@@ -577,70 +577,70 @@
 
 ### 🛠️ Engineering & Quality
 
-- [skills](#1-mattpocockskills-342k-) — Matt Pocock's personal skills directory, curated directly fr…
-- [superpowers](#2-obrasuperpowers-335k-) — A complete coding agent software development methodology and…
-- [ECC](#3-affaan-mecc-319k-) — Engineering optimization system for coding agents including …
-- [andrej-karpathy-skills](#4-multica-aiandrej-karpathy-skills-239k-) — Distilled from Andrej Karpathy's (former OpenAI / Tesla AI l…
-- [ponytail](#5-dietrichgebertponytail-207k-) — Makes your AI agent think like the laziest senior dev in the…
-- [caveman](#11-juliusbrusseecaveman-125k-) — Claude Code skill that cuts token usage with caveman-style m…
-- [agent-skills](#13-addyosmaniagent-skills-123k-) — Production-grade AI coding agent engineering skills collecti…
-- [security-audit-skill](#16-cloudflaresecurity-audit-skill-83k-) — Cloudflare's code-security audit skill coordinates isolated …
-- [skills](#23-emilkowalskiskills-64k-) — Agent skills for designers and engineers covering animation …
+- [skills](#1-mattpocockskills-346k-) — Matt Pocock's personal skills directory, curated directly fr…
+- [superpowers](#2-obrasuperpowers-337k-) — A complete coding agent software development methodology and…
+- [ECC](#3-affaan-mecc-322k-) — Engineering optimization system for coding agents including …
+- [andrej-karpathy-skills](#4-multica-aiandrej-karpathy-skills-241k-) — Distilled from Andrej Karpathy's (former OpenAI / Tesla AI l…
+- [ponytail](#5-dietrichgebertponytail-211k-) — Makes your AI agent think like the laziest senior dev in the…
+- [caveman](#11-juliusbrusseecaveman-126k-) — Claude Code skill that cuts token usage with caveman-style m…
+- [agent-skills](#13-addyosmaniagent-skills-124k-) — Production-grade AI coding agent engineering skills collecti…
+- [security-audit-skill](#16-cloudflaresecurity-audit-skill-86k-) — Cloudflare's code-security audit skill coordinates isolated …
+- [skills](#23-emilkowalskiskills-65k-) — Agent skills for designers and engineers covering animation …
 - [reverse-skill](#30-zhaoxuya520reverse-skill-46k-) — Agent skill router for authorized reverse engineering, penet…
 - [Anthropic-Cybersecurity-Skills](#34-mukul975anthropic-cybersecurity-skills-37k-) — Community cybersecurity skills library for AI agents, follow…
 
 ### 🔁 Development Workflows & Agent Harnesses
 
-- [superpowers](#2-obrasuperpowers-335k-) — A complete coding agent software development methodology and…
-- [ECC](#3-affaan-mecc-319k-) — Engineering optimization system for coding agents including …
-- [andrej-karpathy-skills](#4-multica-aiandrej-karpathy-skills-239k-) — Distilled from Andrej Karpathy's (former OpenAI / Tesla AI l…
-- [ponytail](#5-dietrichgebertponytail-207k-) — Makes your AI agent think like the laziest senior dev in the…
+- [superpowers](#2-obrasuperpowers-337k-) — A complete coding agent software development methodology and…
+- [ECC](#3-affaan-mecc-322k-) — Engineering optimization system for coding agents including …
+- [andrej-karpathy-skills](#4-multica-aiandrej-karpathy-skills-241k-) — Distilled from Andrej Karpathy's (former OpenAI / Tesla AI l…
+- [ponytail](#5-dietrichgebertponytail-211k-) — Makes your AI agent think like the laziest senior dev in the…
 - [agency-agents](#7-msitarzewskiagency-agents-174k-) — An English-language collection of AI specialist roles for en…
-- [gstack](#9-garrytangstack-143k-) — Skills and slash commands for coding agents covering product…
-- [caveman](#11-juliusbrusseecaveman-125k-) — Claude Code skill that cuts token usage with caveman-style m…
+- [gstack](#9-garrytangstack-144k-) — Skills and slash commands for coding agents covering product…
+- [caveman](#11-juliusbrusseecaveman-126k-) — Claude Code skill that cuts token usage with caveman-style m…
 
 ### 🎨 Visual, UI & Content Design
 
-- [ui-ux-pro-max-skill](#8-nextlevelbuilderui-ux-pro-max-skill-161k-) — An AI Skill that provides design intelligence for building p…
-- [taste-skill](#10-leonxlnxtaste-skill-127k-) — Open-source design taste skill that gives Cursor, Codex, Cla…
-- [impeccable](#12-pbakausimpeccable-124k-) — Frontend-design guidance and quality tools for AI coding age…
-- [archify](#14-tt-a1iarchify-106k-) — Agent skill that turns codebases or system descriptions into…
-- [diagram-design](#19-cathrynlaverydiagram-design-80k-) — Editorial diagram-design skill for Claude Code, Codex, and P…
-- [hallmark](#21-nutlopehallmark-68k-) — Anti-AI-slop design skill for Claude Code, Cursor, and Codex…
-- [skills](#23-emilkowalskiskills-64k-) — Agent skills for designers and engineers covering animation …
-- [awesome-gpt-image-2](#35-freestyleflyawesome-gpt-image-2-36k-) — Prompt-as-Code engine, case library, and agent skill for GPT…
-- [anatomy](#38-wheresryan22anatomy-31k-) — A visualization skill that explains technical concepts throu…
+- [ui-ux-pro-max-skill](#8-nextlevelbuilderui-ux-pro-max-skill-163k-) — An AI Skill that provides design intelligence for building p…
+- [taste-skill](#10-leonxlnxtaste-skill-129k-) — Open-source design taste skill that gives Cursor, Codex, Cla…
+- [impeccable](#12-pbakausimpeccable-126k-) — Frontend-design guidance and quality tools for AI coding age…
+- [archify](#14-tt-a1iarchify-109k-) — Agent skill that turns codebases or system descriptions into…
+- [diagram-design](#18-cathrynlaverydiagram-design-82k-) — Editorial diagram-design skill for Claude Code, Codex, and P…
+- [hallmark](#21-nutlopehallmark-70k-) — Anti-AI-slop design skill for Claude Code, Cursor, and Codex…
+- [skills](#23-emilkowalskiskills-65k-) — Agent skills for designers and engineers covering animation …
+- [awesome-gpt-image-2](#35-freestyleflyawesome-gpt-image-2-37k-) — Prompt-as-Code engine, case library, and agent skill for GPT…
+- [anatomy](#37-wheresryan22anatomy-31k-) — A visualization skill that explains technical concepts throu…
 - [baoyu-skills](#41-jimliubaoyu-skills-28k-) — Skills shared by Baoyu for improving daily work efficiency w…
 
 ### 📚 Research, Writing & Knowledge Management
 
-- [last30days-skill](#17-mvanhornlast30days-skill-82k-) — AI agent research skill that searches any topic across Reddi…
-- [humanizer](#20-bladerhumanizer-78k-) — A text-editing skill for revising common AI-writing patterns
-- [academic-research-skills](#24-imbad0202academic-research-skills-60k-) — Academic research Skills for Claude Code: Research → Writing…
+- [last30days-skill](#17-mvanhornlast30days-skill-84k-) — AI agent research skill that searches any topic across Reddi…
+- [humanizer](#20-bladerhumanizer-80k-) — A text-editing skill for revising common AI-writing patterns
+- [academic-research-skills](#24-imbad0202academic-research-skills-61k-) — Academic research Skills for Claude Code: Research → Writing…
 - [scientific-agent-skills](#25-k-dense-aiscientific-agent-skills-60k-) — K-Dense's collection of scientific-research agent skills for…
-- [obsidian-skills](#27-kepanoobsidian-skills-57k-) — Agent Skills for Obsidian that teach your agent how to use M…
+- [obsidian-skills](#27-kepanoobsidian-skills-58k-) — Agent Skills for Obsidian that teach your agent how to use M…
 - [book-to-skill](#32-virgiliojr94book-to-skill-40k-) — >>>>>> 38aa891 (chore: update skills-top-stars 2026-07-08)
 
 ### 📈 Product, Career & Business
 
 - [agency-agents](#7-msitarzewskiagency-agents-174k-) — An English-language collection of AI specialist roles for en…
-- [career-ops](#15-career-ops-hqcareer-ops-87k-) — AI-powered job search system built on Claude Code
-- [marketingskills](#22-coreyhaines31marketingskills-65k-) — A collection of agent skills for technical marketers and fou…
+- [career-ops](#15-career-ops-hqcareer-ops-88k-) — AI-powered job search system built on Claude Code
+- [marketingskills](#22-coreyhaines31marketingskills-66k-) — A collection of agent skills for technical marketers and fou…
 - [knowledge-work-plugins](#33-anthropicsknowledge-work-plugins-38k-) — Anthropic's open-source plugins for knowledge workers, combi…
 - [pm-skills](#40-phurynpm-skills-29k-) — PM Skills Marketplace: 100+ agentic skills, commands, and pl…
 
 ### 🌐 Standards, Ecosystem & Skills Collections
 
-- [skills](#6-anthropicsskills-206k-) — Anthropic's official Agent Skills implementation
-- [awesome-claude-skills](#18-composiohqawesome-claude-skills-81k-) — Curated Claude Skills list covering workflow customization, …
+- [skills](#6-anthropicsskills-208k-) — Anthropic's official Agent Skills implementation
+- [awesome-claude-skills](#19-composiohqawesome-claude-skills-82k-) — Curated Claude Skills list covering workflow customization, …
 - [awesome-claude-code](#26-hesreallyhimawesome-claude-code-60k-) — Curated Claude Code Skills, Hooks, Slash Commands, Agent Orc…
 - [awesome-openclaw-skills](#28-voltagentawesome-openclaw-skills-54k-) — Comprehensive OpenClaw Skills directory
-- [claude-plugins-official](#29-anthropicsclaude-plugins-official-49k-) — Anthropic's official curated directory of high-quality Claud…
+- [claude-plugins-official](#29-anthropicsclaude-plugins-official-50k-) — Anthropic's official curated directory of high-quality Claud…
 - [skills](#31-vercel-labsskills-43k-) — `npx skills` tool — open-source agent skills CLI
 - [knowledge-work-plugins](#33-anthropicsknowledge-work-plugins-38k-) — Anthropic's open-source plugins for knowledge workers, combi…
 - [agent-skills](#36-vercel-labsagent-skills-36k-) — Vercel's official agent skills collection
-- [claude-skills](#37-alirezarezvaniclaude-skills-31k-) — 337 Claude Code skills and agent plugins covering Claude Cod…
-- [skills](#39-openaiskills-29k-) — Codex Skills directory
+- [claude-skills](#38-alirezarezvaniclaude-skills-31k-) — 337 Claude Code skills and agent plugins covering Claude Cod…
+- [skills](#39-openaiskills-30k-) — Codex Skills directory
 - [baoyu-skills](#41-jimliubaoyu-skills-28k-) — Skills shared by Baoyu for improving daily work efficiency w…
 - [agentskills](#42-agentskillsagentskills-28k-) — Open specification and documentation for Agent Skills — the …
 
@@ -668,4 +668,4 @@ Linked projects remain under their respective upstream licenses.
 
 ---
 
-*Curated by wind8 | 2026-12-08*
+*Curated by wind8 | 2026-12-13*
