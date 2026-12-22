@@ -3,7 +3,7 @@
 **中文** | [English](./README.en.md) · [备选榜](./README.overflow.md)
 
 > GitHub 高星 Skills 项目精选  
-> 来源：[wind8ai 的 skills 列表](https://github.com/stars/wind8ai/lists/skills) · 更新：2026-12-20
+> 来源：[wind8ai 的 skills 列表](https://github.com/stars/wind8ai/lists/skills) · 更新：2026-12-22
 
 ---
 
@@ -11,56 +11,56 @@
 
 <p><a href="https://github.com/mattpocock"><img src="./assets/featured/matt-pocock.png" width="48" height="48" align="left" hspace="5" alt="Matt Pocock"></a>
 <strong>Matt Pocock</strong> — Total TypeScript 创始人、全职 TypeScript 教育者，曾参与 XState 核心团队并任 Vercel 开发者布道师。<br>
-<a href="https://github.com/mattpocock/skills"><strong>mattpocock/skills</strong></a> · <strong>353k ⭐</strong><br clear="left"></p>
+<a href="https://github.com/mattpocock/skills"><strong>mattpocock/skills</strong></a> · <strong>355k ⭐</strong><br clear="left"></p>
 <p><a href="https://github.com/poteto"><img src="./assets/featured/lauren-tan.png" width="48" height="48" align="left" hspace="5" alt="Lauren Tan"></a>
 <strong>Lauren Tan</strong> — SpaceXAI Grok Bot 工程师、React Compiler 核心成员，持续维护 Cursor 官方工程技能集 pstack。<br>
-<a href="https://github.com/cursor/plugins/tree/main/pstack"><strong>pstack →</strong></a> · <a href="https://github.com/cursor/plugins">cursor/plugins</a> · <strong>26k ⭐</strong><br clear="left"></p>
+<a href="https://github.com/cursor/plugins/tree/main/pstack"><strong>pstack →</strong></a> · <a href="https://github.com/cursor/plugins">cursor/plugins</a> · <strong>27k ⭐</strong><br clear="left"></p>
 <p><a href="https://github.com/affaan-m"><img src="./assets/featured/affaan-mustafa.png" width="48" height="48" align="left" hspace="5" alt="Affaan Mustafa"></a>
 <strong>Affaan Mustafa</strong> — ECC 创建者，专注 Agent 工程、工作流优化与安全。<br>
-<a href="https://github.com/affaan-m/ECC"><strong>affaan-m/ECC</strong></a> · <strong>325k ⭐</strong><br clear="left"></p>
+<a href="https://github.com/affaan-m/ECC"><strong>affaan-m/ECC</strong></a> · <strong>326k ⭐</strong><br clear="left"></p>
 
 ---
 
 ## 目录
 
-01. [mattpocock/skills (353k ⭐)](#1-mattpocockskills-353k-)
-02. [obra/superpowers (341k ⭐)](#2-obrasuperpowers-341k-)
-03. [affaan-m/ECC (325k ⭐)](#3-affaan-mecc-325k-)
+01. [mattpocock/skills (355k ⭐)](#1-mattpocockskills-355k-)
+02. [obra/superpowers (342k ⭐)](#2-obrasuperpowers-342k-)
+03. [affaan-m/ECC (326k ⭐)](#3-affaan-mecc-326k-)
 04. [multica-ai/andrej-karpathy-skills (242k ⭐)](#4-multica-aiandrej-karpathy-skills-242k-)
-05. [DietrichGebert/ponytail (217k ⭐)](#5-dietrichgebertponytail-217k-)
-06. [anthropics/skills (210k ⭐)](#6-anthropicsskills-210k-)
+05. [DietrichGebert/ponytail (218k ⭐)](#5-dietrichgebertponytail-218k-)
+06. [anthropics/skills (211k ⭐)](#6-anthropicsskills-211k-)
 07. [msitarzewski/agency-agents (177k ⭐)](#7-msitarzewskiagency-agents-177k-)
-08. [nextlevelbuilder/ui-ux-pro-max-skill (166k ⭐)](#8-nextlevelbuilderui-ux-pro-max-skill-166k-)
+08. [nextlevelbuilder/ui-ux-pro-max-skill (167k ⭐)](#8-nextlevelbuilderui-ux-pro-max-skill-167k-)
 09. [garrytan/gstack (145k ⭐)](#9-garrytangstack-145k-)
-10. [Leonxlnx/taste-skill (131k ⭐)](#10-leonxlnxtaste-skill-131k-)
+10. [Leonxlnx/taste-skill (132k ⭐)](#10-leonxlnxtaste-skill-132k-)
 11. [pbakaus/impeccable (129k ⭐)](#11-pbakausimpeccable-129k-)
 12. [JuliusBrussee/caveman (128k ⭐)](#12-juliusbrusseecaveman-128k-)
 13. [addyosmani/agent-skills (126k ⭐)](#13-addyosmaniagent-skills-126k-)
-14. [tt-a1i/archify (112k ⭐)](#14-tt-a1iarchify-112k-)
+14. [tt-a1i/archify (113k ⭐)](#14-tt-a1iarchify-113k-)
 15. [career-ops-hq/career-ops (90k ⭐)](#15-career-ops-hqcareer-ops-90k-)
 16. [cloudflare/security-audit-skill (89k ⭐)](#16-cloudflaresecurity-audit-skill-89k-)
-17. [mvanhorn/last30days-skill (86k ⭐)](#17-mvanhornlast30days-skill-86k-)
+17. [mvanhorn/last30days-skill (87k ⭐)](#17-mvanhornlast30days-skill-87k-)
 18. [cathrynlavery/diagram-design (83k ⭐)](#18-cathrynlaverydiagram-design-83k-)
 19. [blader/humanizer (83k ⭐)](#19-bladerhumanizer-83k-)
 20. [ComposioHQ/awesome-claude-skills (82k ⭐)](#20-composiohqawesome-claude-skills-82k-)
 21. [Nutlope/hallmark (72k ⭐)](#21-nutlopehallmark-72k-)
-22. [coreyhaines31/marketingskills (67k ⭐)](#22-coreyhaines31marketingskills-67k-)
+22. [coreyhaines31/marketingskills (68k ⭐)](#22-coreyhaines31marketingskills-68k-)
 23. [emilkowalski/skills (67k ⭐)](#23-emilkowalskiskills-67k-)
 24. [Imbad0202/academic-research-skills (61k ⭐)](#24-imbad0202academic-research-skills-61k-)
 25. [K-Dense-AI/scientific-agent-skills (61k ⭐)](#25-k-dense-aiscientific-agent-skills-61k-)
 26. [hesreallyhim/awesome-claude-code (60k ⭐)](#26-hesreallyhimawesome-claude-code-60k-)
-27. [kepano/obsidian-skills (59k ⭐)](#27-kepanoobsidian-skills-59k-)
+27. [kepano/obsidian-skills (60k ⭐)](#27-kepanoobsidian-skills-60k-)
 28. [VoltAgent/awesome-openclaw-skills (54k ⭐)](#28-voltagentawesome-openclaw-skills-54k-)
 29. [anthropics/claude-plugins-official (50k ⭐)](#29-anthropicsclaude-plugins-official-50k-)
 30. [zhaoxuya520/reverse-skill (47k ⭐)](#30-zhaoxuya520reverse-skill-47k-)
-31. [vercel-labs/skills (44k ⭐)](#31-vercel-labsskills-44k-)
+31. [vercel-labs/skills (45k ⭐)](#31-vercel-labsskills-45k-)
 32. [virgiliojr94/book-to-skill (41k ⭐)](#32-virgiliojr94book-to-skill-41k-)
-33. [anthropics/knowledge-work-plugins (38k ⭐)](#33-anthropicsknowledge-work-plugins-38k-)
+33. [anthropics/knowledge-work-plugins (39k ⭐)](#33-anthropicsknowledge-work-plugins-39k-)
 34. [mukul975/Anthropic-Cybersecurity-Skills (38k ⭐)](#34-mukul975anthropic-cybersecurity-skills-38k-)
 35. [freestylefly/awesome-gpt-image-2 (37k ⭐)](#35-freestyleflyawesome-gpt-image-2-37k-)
 36. [vercel-labs/agent-skills (36k ⭐)](#36-vercel-labsagent-skills-36k-)
 37. [wheresryan22/anatomy (32k ⭐)](#37-wheresryan22anatomy-32k-)
-38. [alirezarezvani/claude-skills (31k ⭐)](#38-alirezarezvaniclaude-skills-31k-)
+38. [alirezarezvani/claude-skills (32k ⭐)](#38-alirezarezvaniclaude-skills-32k-)
 39. [openai/skills (31k ⭐)](#39-openaiskills-31k-)
 40. [phuryn/pm-skills (29k ⭐)](#40-phurynpm-skills-29k-)
 41. [JimLiu/baoyu-skills (29k ⭐)](#41-jimliubaoyu-skills-29k-)
@@ -70,10 +70,10 @@
 
 ---
 
-## 1. mattpocock/skills (353k ⭐)
+## 1. mattpocock/skills (355k ⭐)
 
 **🔗** https://github.com/mattpocock/skills  
-**🍴** Fork 30k | **🔄** Updated 2026-12-19  
+**🍴** Fork 30k | **🔄** Updated 2026-12-21  
 **👤** Matt Pocock — TypeScript 教育领域知名 KOL，Total TypeScript 创始人，前 Vercel / Stately 工程师
 
 > Matt Pocock 的个人 skills 目录，直接从他的 .claude 目录整理而来。面向真正的工程师，Shell 实现。
@@ -82,7 +82,7 @@
 
 ---
 
-## 2. obra/superpowers (341k ⭐)
+## 2. obra/superpowers (342k ⭐)
 
 **🔗** https://github.com/obra/superpowers  
 **🍴** Fork 30k | **🔄** Updated 2026-12-18  
@@ -94,10 +94,10 @@
 
 ---
 
-## 3. affaan-m/ECC (325k ⭐)
+## 3. affaan-m/ECC (326k ⭐)
 
 **🔗** https://github.com/affaan-m/ECC  
-**🍴** Fork 48k | **🔄** Updated 2026-12-19  
+**🍴** Fork 48k | **🔄** Updated 2026-12-22  
 **👤** Affaan Mustafa — ECC 开源 Agent 工程优化系统作者
 
 > 面向 Claude Code、Codex、OpenCode 与 Cursor 等 coding agent 的工程优化系统，提供覆盖 API 设计、编码规范、测试、安全、研究和内容工作的 Skills，并结合 instincts、memory 与验证机制持续改进执行质量。
@@ -118,7 +118,7 @@
 
 ---
 
-## 5. DietrichGebert/ponytail (217k ⭐)
+## 5. DietrichGebert/ponytail (218k ⭐)
 
 **🔗** https://github.com/DietrichGebert/ponytail  
 **🍴** Fork 13k | **🔄** Updated 2026-12-14  
@@ -130,7 +130,7 @@
 
 ---
 
-## 6. anthropics/skills (210k ⭐)
+## 6. anthropics/skills (211k ⭐)
 
 **🔗** https://github.com/anthropics/skills  
 **🍴** Fork 25k | **🔄** Updated 2026-12-17  
@@ -145,7 +145,7 @@
 ## 7. msitarzewski/agency-agents (177k ⭐)
 
 **🔗** https://github.com/msitarzewski/agency-agents  
-**🍴** Fork 29k | **🔄** Updated 2026-12-03  
+**🍴** Fork 29k | **🔄** Updated 2026-12-22  
 **👤** Michael Sitarzewski — Agency Agents 作者
 
 > 英文 AI 专家角色库，涵盖工程、设计、产品和营销。每个 Markdown 文件定义角色职责、工作流程和交付物，可安装到 Claude Code、Codex、Cursor 等工具中使用。
@@ -154,10 +154,10 @@
 
 ---
 
-## 8. nextlevelbuilder/ui-ux-pro-max-skill (166k ⭐)
+## 8. nextlevelbuilder/ui-ux-pro-max-skill (167k ⭐)
 
 **🔗** https://github.com/nextlevelbuilder/ui-ux-pro-max-skill  
-**🍴** Fork 17k | **🔄** Updated 2026-12-19  
+**🍴** Fork 17k | **🔄** Updated 2026-12-22  
 **👤** Next Level Builder — UI UX Pro Max Skill 作者，内置 161 条设计推理规则与 67 种 UI 风格
 
 > 面向多平台专业 UI/UX 构建的设计智能 Skill，为 AI coding agent 提供设计决策与界面产出能力。
@@ -169,7 +169,7 @@
 ## 9. garrytan/gstack (145k ⭐)
 
 **🔗** https://github.com/garrytan/gstack  
-**🍴** Fork 21k | **🔄** Updated 2026-12-20  
+**🍴** Fork 21k | **🔄** Updated 2026-12-22  
 **👤** Garry Tan — gstack 作者
 
 > 把产品评审、架构设计、代码审查、浏览器测试和发布流程封装成编码 Agent 可调用的 Skills 和斜杠命令。
@@ -178,10 +178,10 @@
 
 ---
 
-## 10. Leonxlnx/taste-skill (131k ⭐)
+## 10. Leonxlnx/taste-skill (132k ⭐)
 
 **🔗** https://github.com/Leonxlnx/taste-skill  
-**🍴** Fork 8.9k | **🔄** Updated 2026-12-20  
+**🍴** Fork 9k | **🔄** Updated 2026-12-22  
 **👤** Leon Lin — Taste Skill 创始人，专注 AI coding agents 的前端设计品味
 
 > 开源设计品味技能，为 Cursor、Codex、Claude Code、Devin 等 AI coding agent 提供更好的布局、排版、间距、层次、动效和整体设计方向，减少通用无味的 AI 输出。
@@ -193,7 +193,7 @@
 ## 11. pbakaus/impeccable (129k ⭐)
 
 **🔗** https://github.com/pbakaus/impeccable  
-**🍴** Fork 7.9k | **🔄** Updated 2026-12-20  
+**🍴** Fork 7.9k | **🔄** Updated 2026-12-22  
 **👤** Paul Bakaus — Creative Technologist、jQuery UI 与 Impeccable 作者
 
 > 面向 AI coding agent 的前端设计指导与质量工具。通过设计命令、浏览器实时迭代和确定性检测规则，支持界面规划、审查、动效、排版与交付前打磨。
@@ -226,10 +226,10 @@
 
 ---
 
-## 14. tt-a1i/archify (112k ⭐)
+## 14. tt-a1i/archify (113k ⭐)
 
 **🔗** https://github.com/tt-a1i/archify  
-**🍴** Fork 7.7k | **🔄** Updated 2026-12-20  
+**🍴** Fork 7.8k | **🔄** Updated 2026-12-22  
 **👤** tt-a1i — Archify 可验证架构图 Skill 作者
 
 > 将代码库或系统描述转为可验证交互式系统地图的 Agent Skill，以类型化 JSON IR 和确定性检查生成自包含 HTML，并导出 PNG、SVG、WebM 与分享卡片。
@@ -241,7 +241,7 @@
 ## 15. career-ops-hq/career-ops (90k ⭐)
 
 **🔗** https://github.com/career-ops-hq/career-ops  
-**🍴** Fork 16k | **🔄** Updated 2026-12-20  
+**🍴** Fork 16k | **🔄** Updated 2026-12-21  
 **👤** Santiago Fernández de Valderrama — Applied AI Operator，16+ 年生产经验，曾将手机维修业务以 90% AI 自助服务规模化出售
 
 > AI 驱动的求职系统，基于 Claude Code 构建。14 种技能模式，Go 仪表板，PDF 生成，批量处理。631 次评估，HITL 设计。
@@ -253,7 +253,7 @@
 ## 16. cloudflare/security-audit-skill (89k ⭐)
 
 **🔗** https://github.com/cloudflare/security-audit-skill  
-**🍴** Fork 6.1k | **🔄** Updated 2026-12-17  
+**🍴** Fork 6.2k | **🔄** Updated 2026-12-17  
 **👤** Cloudflare — security-audit-skill 与漏洞发现工作流维护团队
 
 > Cloudflare 的代码安全审计 Skill，以隔离 Agent 协作执行侦察、覆盖驱动排查、候选漏洞验证与独立复核。将已确认、待验证和已否定结果分别记录，并从结构化证据生成报告。
@@ -262,10 +262,10 @@
 
 ---
 
-## 17. mvanhorn/last30days-skill (86k ⭐)
+## 17. mvanhorn/last30days-skill (87k ⭐)
 
 **🔗** https://github.com/mvanhorn/last30days-skill  
-**🍴** Fork 7.8k | **🔄** Updated 2026-12-19  
+**🍴** Fork 7.7k | **🔄** Updated 2026-12-21  
 **👤** Matt Van Horn (mvanhorn) — 连续创业者，Lyft 前身公司联合创始人，June（智能烤箱，被 Weber 收购）联合创始人
 
 > AI agent 研究技能，可跨 Reddit、X、YouTube、Hacker News、Polymarket 及全网检索任意主题，并综合生成有据可查的摘要报告。
@@ -277,7 +277,7 @@
 ## 18. cathrynlavery/diagram-design (83k ⭐)
 
 **🔗** https://github.com/cathrynlavery/diagram-design  
-**🍴** Fork 5.7k | **🔄** Updated 2026-12-19  
+**🍴** Fork 5.6k | **🔄** Updated 2026-12-21  
 **👤** Cathryn Lavery — BestSelf.co 创始人，diagram-design 作者
 
 > 面向 Claude Code、Codex 与 Pi 的编辑级图表设计 Skill，提供 38 种架构、流程、数据与战略图表类型，输出自包含 HTML + SVG，并支持品牌适配与可选动效。
@@ -313,7 +313,7 @@
 ## 21. Nutlope/hallmark (72k ⭐)
 
 **🔗** https://github.com/Nutlope/hallmark  
-**🍴** Fork 4.1k | **🔄** Updated 2026-11-11  
+**🍴** Fork 4.2k | **🔄** Updated 2026-11-11  
 **👤** Hassan El Mghari（Nutlope）— Hallmark 与 AI 开发工具作者
 
 > 面向 Claude Code、Cursor 与 Codex 的反 AI 同质化设计 Skill，通过明确的视觉约束帮助 Agent 产出更有辨识度的界面与前端体验。
@@ -322,10 +322,10 @@
 
 ---
 
-## 22. coreyhaines31/marketingskills (67k ⭐)
+## 22. coreyhaines31/marketingskills (68k ⭐)
 
 **🔗** https://github.com/coreyhaines31/marketingskills  
-**🍴** Fork 10k | **🔄** Updated 2026-12-17  
+**🍴** Fork 10k | **🔄** Updated 2026-12-22  
 **👤** Corey Haines — 营销人员、开发者与创业者，Marketing Skills 作者
 
 > 面向技术营销人员与创业者的 Agent Skills 合集。提供转化优化、文案、SEO、分析和增长工作流，并通过共享产品营销上下文衔接各项任务。
@@ -349,7 +349,7 @@
 ## 24. Imbad0202/academic-research-skills (61k ⭐)
 
 **🔗** https://github.com/Imbad0202/academic-research-skills  
-**🍴** Fork 4.6k | **🔄** Updated 2026-12-20  
+**🍴** Fork 4.7k | **🔄** Updated 2026-12-22  
 **👤** Edward Cheng-I Wu (Imbad0202) — 独立开发者，专注学术研究与 AI 工作流融合
 
 > 面向 Claude Code 的学术研究 Skills：研究 → 写作 → 审阅 → 修订 → 定稿，覆盖学术论文全流程。
@@ -361,7 +361,7 @@
 ## 25. K-Dense-AI/scientific-agent-skills (61k ⭐)
 
 **🔗** https://github.com/K-Dense-AI/scientific-agent-skills  
-**🍴** Fork 5.3k | **🔄** Updated 2026-12-14  
+**🍴** Fork 5.3k | **🔄** Updated 2026-12-21  
 **👤** K-Dense — 开发科学研究 Agent 工具与 Scientific Agent Skills 的团队
 
 > K-Dense 维护的科学研究 Agent Skills 合集，覆盖科学计算、专业数据库、数据分析与学术沟通。将工具使用约定和验证步骤整理为可复用工作流，适配支持 Agent Skills 标准的宿主。
@@ -373,7 +373,7 @@
 ## 26. hesreallyhim/awesome-claude-code (60k ⭐)
 
 **🔗** https://github.com/hesreallyhim/awesome-claude-code  
-**🍴** Fork 5.1k | **🔄** Updated 2026-12-20  
+**🍴** Fork 5.1k | **🔄** Updated 2026-12-22  
 **👤** hesreallyhim — 社区知名整理者，专注 Claude Code 生态资源汇聚
 
 > Claude Code 精选 Skills、Hooks、Slash Commands、Agent 编排器、应用和插件列表。覆盖 Claude Code 生态最完整的社区精选资源。
@@ -382,7 +382,7 @@
 
 ---
 
-## 27. kepano/obsidian-skills (59k ⭐)
+## 27. kepano/obsidian-skills (60k ⭐)
 
 **🔗** https://github.com/kepano/obsidian-skills  
 **🍴** Fork 4.1k | **🔄** Updated 2026-12-14  
@@ -397,7 +397,7 @@
 ## 28. VoltAgent/awesome-openclaw-skills (54k ⭐)
 
 **🔗** https://github.com/VoltAgent/awesome-openclaw-skills  
-**🍴** Fork 5.1k | **🔄** Updated 2026-12-13  
+**🍴** Fork 5.1k | **🔄** Updated 2026-12-21  
 **👤** VoltAgent — OpenClaw 生态深度参与者，Skills Registry 社区维护团队
 
 > OpenClaw Skills 大全。从官方 Skills Registry 筛选分类了 5400+ skills，是目前最全的 OpenClaw 技能库。
@@ -409,7 +409,7 @@
 ## 29. anthropics/claude-plugins-official (50k ⭐)
 
 **🔗** https://github.com/anthropics/claude-plugins-official  
-**🍴** Fork 5.4k | **🔄** Updated 2026-12-18  
+**🍴** Fork 5.4k | **🔄** Updated 2026-12-21  
 **👤** Anthropic 官方团队 — Claude 母公司维护的高质量插件官方目录
 
 > Anthropic 官方维护的高质量 Claude Code Plugins 目录。
@@ -421,7 +421,7 @@
 ## 30. zhaoxuya520/reverse-skill (47k ⭐)
 
 **🔗** https://github.com/zhaoxuya520/reverse-skill  
-**🍴** Fork 7k | **🔄** Updated 2026-11-14  
+**🍴** Fork 7k | **🔄** Updated 2026-12-20  
 **👤** ZhaoXu（zhaoxuya520）— reverse-skill 网络安全技能路由包作者
 
 > 面向经授权逆向工程、渗透测试与安全研究的 Agent Skill 路由包。它按 APK、二进制、前端加密、PCAP 等场景选择方法和工具，并沉淀可复用的证据链与经验库。
@@ -430,10 +430,10 @@
 
 ---
 
-## 31. vercel-labs/skills (44k ⭐)
+## 31. vercel-labs/skills (45k ⭐)
 
 **🔗** https://github.com/vercel-labs/skills  
-**🍴** Fork 4k | **🔄** Updated 2026-12-17  
+**🍴** Fork 4k | **🔄** Updated 2026-12-22  
 **👤** Vercel Labs — Vercel 官方实验室，`npx skills` 工具的发布方
 
 > `npx skills` 工具——开源 agent skills 命令行工具。快速发现、安装和管理 agent 技能。
@@ -454,10 +454,10 @@
 
 ---
 
-## 33. anthropics/knowledge-work-plugins (38k ⭐)
+## 33. anthropics/knowledge-work-plugins (39k ⭐)
 
 **🔗** https://github.com/anthropics/knowledge-work-plugins  
-**🍴** Fork 4.3k | **🔄** Updated 2026-12-18  
+**🍴** Fork 4.4k | **🔄** Updated 2026-12-18  
 **👤** Anthropic — Knowledge Work Plugins 知识工作插件团队
 
 > Anthropic 面向知识工作者的开源插件集合，将 Skills、MCP 连接器与命令按产品、销售、营销、财务、法务、数据和研究等职能组合，适用于 Claude Cowork 与 Claude Code，并支持按团队流程定制。
@@ -469,7 +469,7 @@
 ## 34. mukul975/Anthropic-Cybersecurity-Skills (38k ⭐)
 
 **🔗** https://github.com/mukul975/Anthropic-Cybersecurity-Skills  
-**🍴** Fork 4.6k | **🔄** Updated 2026-12-10  
+**🍴** Fork 4.7k | **🔄** Updated 2026-12-10  
 **👤** Mahipal（mukul975）— 网络安全与 AI 安全研究者，Anthropic Cybersecurity Skills 作者
 
 > 社区维护的网络安全 Agent Skills 库，按 agentskills.io 标准覆盖安全运营、取证、威胁狩猎、渗透测试与 AI 安全等领域，并映射 MITRE ATT&CK、NIST CSF 等框架；仅供授权与合法场景使用，与 Anthropic 无隶属关系。
@@ -514,7 +514,7 @@
 
 ---
 
-## 38. alirezarezvani/claude-skills (31k ⭐)
+## 38. alirezarezvani/claude-skills (32k ⭐)
 
 **🔗** https://github.com/alirezarezvani/claude-skills  
 **🍴** Fork 4.3k | **🔄** Updated 2026-12-05  
@@ -577,11 +577,11 @@
 
 ### 🛠️ 工程开发与质量
 
-- [skills](#1-mattpocockskills-353k-) — Matt Pocock 的个人 skills 目录，直接从他的 .claude 目录整理而来
-- [superpowers](#2-obrasuperpowers-341k-) — 完整的 coding agent 软件开发方法论与技能框架
-- [ECC](#3-affaan-mecc-325k-) — 面向 Claude Code、Codex、OpenCode 与 Cursor 等 coding agent 的工程优化系…
+- [skills](#1-mattpocockskills-355k-) — Matt Pocock 的个人 skills 目录，直接从他的 .claude 目录整理而来
+- [superpowers](#2-obrasuperpowers-342k-) — 完整的 coding agent 软件开发方法论与技能框架
+- [ECC](#3-affaan-mecc-326k-) — 面向 Claude Code、Codex、OpenCode 与 Cursor 等 coding agent 的工程优化系…
 - [andrej-karpathy-skills](#4-multica-aiandrej-karpathy-skills-242k-) — 整理自 Andrej Karpathy（前 OpenAI / Tesla AI 负责人）的 LLM 编码陷阱观察，以单个…
-- [ponytail](#5-dietrichgebertponytail-217k-) — 让 AI agent 像「最懒的 senior dev」一样思考：最好的代码，是你从未写下的那部分
+- [ponytail](#5-dietrichgebertponytail-218k-) — 让 AI agent 像「最懒的 senior dev」一样思考：最好的代码，是你从未写下的那部分
 - [caveman](#12-juliusbrusseecaveman-128k-) — Claude Code Token 优化 Skill：用「原始人」式极简表达削减约 65% token 消耗，少字了事
 - [agent-skills](#13-addyosmaniagent-skills-126k-) — 生产级 AI coding agent 工程技能集合
 - [security-audit-skill](#16-cloudflaresecurity-audit-skill-89k-) — Cloudflare 的代码安全审计 Skill，以隔离 Agent 协作执行侦察、覆盖驱动排查、候选漏洞验证与独立复核
@@ -591,20 +591,20 @@
 
 ### 🔁 研发流程与 Agent Harness
 
-- [superpowers](#2-obrasuperpowers-341k-) — 完整的 coding agent 软件开发方法论与技能框架
-- [ECC](#3-affaan-mecc-325k-) — 面向 Claude Code、Codex、OpenCode 与 Cursor 等 coding agent 的工程优化系…
+- [superpowers](#2-obrasuperpowers-342k-) — 完整的 coding agent 软件开发方法论与技能框架
+- [ECC](#3-affaan-mecc-326k-) — 面向 Claude Code、Codex、OpenCode 与 Cursor 等 coding agent 的工程优化系…
 - [andrej-karpathy-skills](#4-multica-aiandrej-karpathy-skills-242k-) — 整理自 Andrej Karpathy（前 OpenAI / Tesla AI 负责人）的 LLM 编码陷阱观察，以单个…
-- [ponytail](#5-dietrichgebertponytail-217k-) — 让 AI agent 像「最懒的 senior dev」一样思考：最好的代码，是你从未写下的那部分
+- [ponytail](#5-dietrichgebertponytail-218k-) — 让 AI agent 像「最懒的 senior dev」一样思考：最好的代码，是你从未写下的那部分
 - [agency-agents](#7-msitarzewskiagency-agents-177k-) — 英文 AI 专家角色库，涵盖工程、设计、产品和营销
 - [gstack](#9-garrytangstack-145k-) — 把产品评审、架构设计、代码审查、浏览器测试和发布流程封装成编码 Agent 可调用的 Skills 和斜杠命令
 - [caveman](#12-juliusbrusseecaveman-128k-) — Claude Code Token 优化 Skill：用「原始人」式极简表达削减约 65% token 消耗，少字了事
 
 ### 🎨 视觉、UI 与内容设计
 
-- [ui-ux-pro-max-skill](#8-nextlevelbuilderui-ux-pro-max-skill-166k-) — 面向多平台专业 UI/UX 构建的设计智能 Skill，为 AI coding agent 提供设计决策与界面产出能力
-- [taste-skill](#10-leonxlnxtaste-skill-131k-) — 开源设计品味技能，为 Cursor、Codex、Claude Code、Devin 等 AI coding agent …
+- [ui-ux-pro-max-skill](#8-nextlevelbuilderui-ux-pro-max-skill-167k-) — 面向多平台专业 UI/UX 构建的设计智能 Skill，为 AI coding agent 提供设计决策与界面产出能力
+- [taste-skill](#10-leonxlnxtaste-skill-132k-) — 开源设计品味技能，为 Cursor、Codex、Claude Code、Devin 等 AI coding agent …
 - [impeccable](#11-pbakausimpeccable-129k-) — 面向 AI coding agent 的前端设计指导与质量工具
-- [archify](#14-tt-a1iarchify-112k-) — 将代码库或系统描述转为可验证交互式系统地图的 Agent Skill，以类型化 JSON IR 和确定性检查生成自包含 …
+- [archify](#14-tt-a1iarchify-113k-) — 将代码库或系统描述转为可验证交互式系统地图的 Agent Skill，以类型化 JSON IR 和确定性检查生成自包含 …
 - [diagram-design](#18-cathrynlaverydiagram-design-83k-) — 面向 Claude Code、Codex 与 Pi 的编辑级图表设计 Skill，提供 38 种架构、流程、数据与战略图…
 - [hallmark](#21-nutlopehallmark-72k-) — 面向 Claude Code、Cursor 与 Codex 的反 AI 同质化设计 Skill，通过明确的视觉约束帮助 …
 - [skills](#23-emilkowalskiskills-67k-) — 面向设计师与工程师的 Agent Skills 集合，覆盖 Web、Expo 与 Apple 平台的动画设计、交互动效评…
@@ -614,32 +614,32 @@
 
 ### 📚 研究、写作与知识管理
 
-- [last30days-skill](#17-mvanhornlast30days-skill-86k-) — AI agent 研究技能，可跨 Reddit、X、YouTube、Hacker News、Polymarket 及全网…
+- [last30days-skill](#17-mvanhornlast30days-skill-87k-) — AI agent 研究技能，可跨 Reddit、X、YouTube、Hacker News、Polymarket 及全网…
 - [humanizer](#19-bladerhumanizer-83k-) — 用于修改 AI 写作常见句式与表达习惯的文本编辑 Skill
 - [academic-research-skills](#24-imbad0202academic-research-skills-61k-) — 面向 Claude Code 的学术研究 Skills：研究 → 写作 → 审阅 → 修订 → 定稿，覆盖学术论文全流程
 - [scientific-agent-skills](#25-k-dense-aiscientific-agent-skills-61k-) — K-Dense 维护的科学研究 Agent Skills 合集，覆盖科学计算、专业数据库、数据分析与学术沟通
-- [obsidian-skills](#27-kepanoobsidian-skills-59k-) — Obsidian 的 Agent Skills，教你的 agent 如何使用 Markdown、Bases、JSON C…
+- [obsidian-skills](#27-kepanoobsidian-skills-60k-) — Obsidian 的 Agent Skills，教你的 agent 如何使用 Markdown、Bases、JSON C…
 - [book-to-skill](#32-virgiliojr94book-to-skill-41k-) — 将技术书籍 PDF 一键转为 Claude Code Skill，便于边开发边查阅、学习与引用书中知识
 
 ### 📈 产品、职业与商业
 
 - [agency-agents](#7-msitarzewskiagency-agents-177k-) — 英文 AI 专家角色库，涵盖工程、设计、产品和营销
 - [career-ops](#15-career-ops-hqcareer-ops-90k-) — AI 驱动的求职系统，基于 Claude Code 构建
-- [marketingskills](#22-coreyhaines31marketingskills-67k-) — 面向技术营销人员与创业者的 Agent Skills 合集
-- [knowledge-work-plugins](#33-anthropicsknowledge-work-plugins-38k-) — Anthropic 面向知识工作者的开源插件集合，将 Skills、MCP 连接器与命令按产品、销售、营销、财务、法务、…
+- [marketingskills](#22-coreyhaines31marketingskills-68k-) — 面向技术营销人员与创业者的 Agent Skills 合集
+- [knowledge-work-plugins](#33-anthropicsknowledge-work-plugins-39k-) — Anthropic 面向知识工作者的开源插件集合，将 Skills、MCP 连接器与命令按产品、销售、营销、财务、法务、…
 - [pm-skills](#40-phurynpm-skills-29k-) — 产品管理技能市场：100+ agent 技能、命令和插件，覆盖 discovery、策略、执行、发布和增长
 
 ### 🌐 标准、生态与 Skills 合集
 
-- [skills](#6-anthropicsskills-210k-) — Anthropic 官方 Agent Skills 实现
+- [skills](#6-anthropicsskills-211k-) — Anthropic 官方 Agent Skills 实现
 - [awesome-claude-skills](#20-composiohqawesome-claude-skills-82k-) — Claude Skills 精选列表，涵盖工作流定制、资源工具、实践案例
 - [awesome-claude-code](#26-hesreallyhimawesome-claude-code-60k-) — Claude Code 精选 Skills、Hooks、Slash Commands、Agent 编排器、应用和插件列表
 - [awesome-openclaw-skills](#28-voltagentawesome-openclaw-skills-54k-) — OpenClaw Skills 大全
 - [claude-plugins-official](#29-anthropicsclaude-plugins-official-50k-) — Anthropic 官方维护的高质量 Claude Code Plugins 目录
-- [skills](#31-vercel-labsskills-44k-) — `npx skills` 工具——开源 agent skills 命令行工具
-- [knowledge-work-plugins](#33-anthropicsknowledge-work-plugins-38k-) — Anthropic 面向知识工作者的开源插件集合，将 Skills、MCP 连接器与命令按产品、销售、营销、财务、法务、…
+- [skills](#31-vercel-labsskills-45k-) — `npx skills` 工具——开源 agent skills 命令行工具
+- [knowledge-work-plugins](#33-anthropicsknowledge-work-plugins-39k-) — Anthropic 面向知识工作者的开源插件集合，将 Skills、MCP 连接器与命令按产品、销售、营销、财务、法务、…
 - [agent-skills](#36-vercel-labsagent-skills-36k-) — Vercel 官方 agent skills 集合
-- [claude-skills](#38-alirezarezvaniclaude-skills-31k-) — 337 Claude Code skills 和 agent 插件集合，覆盖 Claude Code、Codex、Gem…
+- [claude-skills](#38-alirezarezvaniclaude-skills-32k-) — 337 Claude Code skills 和 agent 插件集合，覆盖 Claude Code、Codex、Gem…
 - [skills](#39-openaiskills-31k-) — Codex Skills 目录
 - [baoyu-skills](#41-jimliubaoyu-skills-29k-) — 宝玉分享的 AI Agent 技能集（适用于 Claude Code、Codex 等），提升日常工作效率
 - [agentskills](#42-agentskillsagentskills-28k-) — Agent Skills 开放标准与规范文档，定义 SKILL.md 格式、参考实现与生态指南（agentskills.…
@@ -668,4 +668,4 @@
 
 ---
 
-*由 wind8 整理 | 2026-12-20*
+*由 wind8 整理 | 2026-12-22*

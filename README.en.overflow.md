@@ -3,19 +3,19 @@
 [中文](./README.overflow.md) | **English** · [Formal List](./README.en.md)
 
 > Star List entries beyond the formal cap of 42, ranked by total GitHub Stars  
-> Source: [wind8ai skills list](https://github.com/stars/wind8ai/lists/skills) · Updated: 2026-12-20
+> Source: [wind8ai skills list](https://github.com/stars/wind8ai/lists/skills) · Updated: 2026-12-22
 
 ---
 
 ## Contents
 
-01. [EveryInc/compound-engineering-plugin (27k ⭐)](#1-everyinccompound-engineering-plugin-27k-)
-02. [cursor/plugins (26k ⭐)](#2-cursorplugins-26k-)
+01. [cursor/plugins (27k ⭐)](#1-cursorplugins-27k-)
+02. [EveryInc/compound-engineering-plugin (27k ⭐)](#2-everyinccompound-engineering-plugin-27k-)
 03. [google/skills (26k ⭐)](#3-googleskills-26k-)
 04. [PrimeIntellect-ai/prime-agent (23k ⭐)](#4-primeintellect-aiprime-agent-23k-)
 05. [jnMetaCode/agency-agents-zh (23k ⭐)](#5-jnmetacodeagency-agents-zh-23k-)
 06. [wanshuiyin/Auto-claude-code-research-in-sleep (21k ⭐)](#6-wanshuiyinauto-claude-code-research-in-sleep-21k-)
-07. [nexu-io/html-anything (20k ⭐)](#7-nexu-iohtml-anything-20k-)
+07. [nexu-io/html-anything (21k ⭐)](#7-nexu-iohtml-anything-21k-)
 08. [greensock/gsap-skills (20k ⭐)](#8-greensockgsap-skills-20k-)
 09. [microsoft/SkillOpt (20k ⭐)](#9-microsoftskillopt-20k-)
 10. [hardikpandya/stop-slop (20k ⭐)](#10-hardikpandyastop-slop-20k-)
@@ -33,14 +33,14 @@
 22. [unclebob/ub-mode (9.6k ⭐)](#22-unclebobub-mode-96k-)
 23. [revfactory/harness (9.5k ⭐)](#23-revfactoryharness-95k-)
 24. [trailofbits/skills (9.1k ⭐)](#24-trailofbitsskills-91k-)
-25. [alchaincyf/huashu-art-motion (8.9k ⭐)](#25-alchaincyfhuashu-art-motion-89k-)
+25. [alchaincyf/huashu-art-motion (9k ⭐)](#25-alchaincyfhuashu-art-motion-9k-)
 26. [yang0/handraw-style (8.9k ⭐)](#26-yang0handraw-style-89k-)
 27. [jnMetaCode/superpowers-zh (8.8k ⭐)](#27-jnmetacodesuperpowers-zh-88k-)
 28. [deanpeters/Product-Manager-Skills (8.4k ⭐)](#28-deanpetersproduct-manager-skills-84k-)
-29. [google-gemini/demolab (8.1k ⭐)](#29-google-geminidemolab-81k-)
+29. [google-gemini/demolab (8.2k ⭐)](#29-google-geminidemolab-82k-)
 30. [lijigang/ljg-skills (7.9k ⭐)](#30-lijigangljg-skills-79k-)
-31. [alchaincyf/darwin-skill (7.4k ⭐)](#31-alchaincyfdarwin-skill-74k-)
-32. [google-gemini/gemini-skills (7.1k ⭐)](#32-google-geminigemini-skills-71k-)
+31. [google-gemini/gemini-skills (7.6k ⭐)](#31-google-geminigemini-skills-76k-)
+32. [alchaincyf/darwin-skill (7.4k ⭐)](#32-alchaincyfdarwin-skill-74k-)
 33. [browser-act/skills (6.5k ⭐)](#33-browser-actskills-65k-)
 34. [geeklee/srt-whiteboard-animation (6.2k ⭐)](#34-geekleesrt-whiteboard-animation-62k-)
 35. [antfu/skills (6.2k ⭐)](#35-antfuskills-62k-)
@@ -63,44 +63,32 @@
 52. [open-gsd/gsd-pi (1.4k ⭐)](#52-open-gsdgsd-pi-14k-)
 53. [wuji-labs/nopua (1.4k ⭐)](#53-wuji-labsnopua-14k-)
 54. [modu-ai/moai-adk (1.3k ⭐)](#54-modu-aimoai-adk-13k-)
-55. [alesha-pro/tools (1.2k ⭐)](#55-alesha-protools-12k-)
+55. [alesha-pro/tools (1.3k ⭐)](#55-alesha-protools-13k-)
 56. [Kappaemme-git/codex-startup-pressure-test-skill (998 ⭐)](#56-kappaemme-gitcodex-startup-pressure-test-skill-998-)
-57. [warpdotdev/oz-skills (820 ⭐)](#57-warpdotdevoz-skills-820-)
-58. [warpdotdev/common-skills (783 ⭐)](#58-warpdotdevcommon-skills-783-)
-59. [microsoft/Resource2Skill (656 ⭐)](#59-microsoftresource2skill-656-)
-60. [zhouwei713/luobo-ppt (565 ⭐)](#60-zhouwei713luobo-ppt-565-)
-61. [antvis/chart-visualization-skills (556 ⭐)](#61-antvischart-visualization-skills-556-)
+57. [warpdotdev/oz-skills (819 ⭐)](#57-warpdotdevoz-skills-819-)
+58. [warpdotdev/common-skills (787 ⭐)](#58-warpdotdevcommon-skills-787-)
+59. [microsoft/Resource2Skill (662 ⭐)](#59-microsoftresource2skill-662-)
+60. [zhouwei713/luobo-ppt (566 ⭐)](#60-zhouwei713luobo-ppt-566-)
+61. [antvis/chart-visualization-skills (557 ⭐)](#61-antvischart-visualization-skills-557-)
 62. [lazypay/Archscribe (403 ⭐)](#62-lazypayarchscribe-403-)
-63. [almendili/skills (387 ⭐)](#63-almendiliskills-387-)
+63. [almendili/skills (386 ⭐)](#63-almendiliskills-386-)
 64. [provencher/codex-skills (278 ⭐)](#64-provenchercodex-skills-278-)
 65. [gnipbao/dao-skill (261 ⭐)](#65-gnipbaodao-skill-261-)
 66. [liby/dotfiles (156 ⭐)](#66-libydotfiles-156-)
 67. [gnurio/nurijanian-skills (134 ⭐)](#67-gnurionurijanian-skills-134-)
 68. [share-skills/pi (107 ⭐)](#68-share-skillspi-107-)
-69. [MichaelRochonnn/mckinsey-bcg-consulting (105 ⭐)](#69-michaelrochonnnmckinsey-bcg-consulting-105-)
+69. [MichaelRochonnn/mckinsey-bcg-consulting (106 ⭐)](#69-michaelrochonnnmckinsey-bcg-consulting-106-)
 70. [didixuxu/didi-skills (88 ⭐)](#70-didixuxudidi-skills-88-)
-71. [YouMind-OpenLab/skills (82 ⭐)](#71-youmind-openlabskills-82-)
-72. [howoneai/xiaolin-explainer-packaging (82 ⭐)](#72-howoneaixiaolin-explainer-packaging-82-)
+71. [howoneai/xiaolin-explainer-packaging (84 ⭐)](#71-howoneaixiaolin-explainer-packaging-84-)
+72. [YouMind-OpenLab/skills (83 ⭐)](#72-youmind-openlabskills-83-)
 73. [wind8ai/plan-handoff (1 ⭐)](#73-wind8aiplan-handoff-1-)
 
 ---
 
-## 1. EveryInc/compound-engineering-plugin (27k ⭐)
-
-**🔗** https://github.com/EveryInc/compound-engineering-plugin  
-**🍴** Forks 2k | **🔄** Updated 2026-12-18  
-**👤** Every — maintainers of the Compound Engineering plugin
-
-> Every's official Compound Engineering plugin, packaging brainstorming, debugging, code and document review, commits, pull-request follow-up, and knowledge compounding as composable skills across Claude Code, Codex, Cursor, and other agent environments.
-
-**Matched Capabilities**: 🧪 TDD Workflow · 📋 Spec-Driven · 🤖 Agent Integration
-
----
-
-## 2. cursor/plugins (26k ⭐)
+## 1. cursor/plugins (27k ⭐)
 
 **🔗** https://github.com/cursor/plugins  
-**🍴** Forks 3k | **🔄** Updated 2026-12-20  
+**🍴** Forks 2.9k | **🔄** Updated 2026-12-22  
 **👤** Cursor — team behind the Cursor plugin specification and official marketplace
 
 > Cursor's official plugin specification and marketplace repository, where standalone manifests package skills, rules, and MCP configuration for developer workflows, agent orchestration, and integrations such as GitHub, Playwright, and Gmail.
@@ -109,10 +97,22 @@
 
 ---
 
+## 2. EveryInc/compound-engineering-plugin (27k ⭐)
+
+**🔗** https://github.com/EveryInc/compound-engineering-plugin  
+**🍴** Forks 2k | **🔄** Updated 2026-12-22  
+**👤** Every — maintainers of the Compound Engineering plugin
+
+> Every's official Compound Engineering plugin, packaging brainstorming, debugging, code and document review, commits, pull-request follow-up, and knowledge compounding as composable skills across Claude Code, Codex, Cursor, and other agent environments.
+
+**Matched Capabilities**: 🧪 TDD Workflow · 📋 Spec-Driven · 🤖 Agent Integration
+
+---
+
 ## 3. google/skills (26k ⭐)
 
 **🔗** https://github.com/google/skills  
-**🍴** Forks 2.2k | **🔄** Updated 2026-12-19  
+**🍴** Forks 2.2k | **🔄** Updated 2026-12-21  
 **👤** Google — open-source teams maintaining agent skills for Google products and technologies
 
 > Google's official agent-skills repository for its products and technologies. Provides installable task guidance for Google Cloud, AI/ML, infrastructure, and developer tools in the Agent Skills format.
@@ -124,7 +124,7 @@
 ## 4. PrimeIntellect-ai/prime-agent (23k ⭐)
 
 **🔗** https://github.com/PrimeIntellect-ai/prime-agent  
-**🍴** Forks 2.5k | **🔄** Updated 2026-12-20  
+**🍴** Forks 2.5k | **🔄** Updated 2026-12-22  
 **👤** Prime Intellect — team behind the self-improving prime-agent coding harness
 
 > Self-improving agent harness for long-running coding tasks, with built-in skills for goals, observation, messaging, editing, heartbeats, and service integrations managed through an RLM execution loop.
@@ -148,7 +148,7 @@
 ## 6. wanshuiyin/Auto-claude-code-research-in-sleep (21k ⭐)
 
 **🔗** https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep  
-**🍴** Forks 1.7k | **🔄** Updated 2026-12-15  
+**🍴** Forks 1.7k | **🔄** Updated 2026-12-21  
 **👤** Yang Ruofeng (wanshuiyin) — Shanghai Jiao Tong University; author of ARIS sleep-mode ML research skills
 
 > ARIS ⚔️ (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for autonomous ML research: cross-model review loops, idea discovery, and experiment automation. No framework, no lock-in — works with Claude Code, Codex, OpenClaw, or any LLM agent.
@@ -157,10 +157,10 @@
 
 ---
 
-## 7. nexu-io/html-anything (20k ⭐)
+## 7. nexu-io/html-anything (21k ⭐)
 
 **🔗** https://github.com/nexu-io/html-anything  
-**🍴** Forks 2.1k | **🔄** Updated 2026-12-20  
+**🍴** Forks 2.1k | **🔄** Updated 2026-12-22  
 **👤** nexu — Open-source Claude Design alternative team, local-first, BYOK model
 
 > The agentic HTML editor — your local AI agent writes the HTML, you ship it. 75 Skills × 9 Surfaces (magazine, deck, poster, XHS/tweet, prototype, data report, Hyperframes), sandboxed iframe preview, exports as HTML/PDF/PPTX/ZIP.
@@ -184,7 +184,7 @@
 ## 9. microsoft/SkillOpt (20k ⭐)
 
 **🔗** https://github.com/microsoft/SkillOpt  
-**🍴** Forks 1.9k | **🔄** Updated 2026-12-20  
+**🍴** Forks 1.9k | **🔄** Updated 2026-12-22  
 **👤** Microsoft Research — creators of the SkillOpt skill text optimizer
 
 > Text-space optimizer that trains reusable natural-language skills for frozen LLM agents via trajectory-driven edits and deployable best_skill.md artifacts.
@@ -256,7 +256,7 @@
 ## 15. handsomestWei/patent-disclosure-skill (14k ⭐)
 
 **🔗** https://github.com/handsomestWei/patent-disclosure-skill  
-**🍴** Forks 1.6k | **🔄** Updated 2026-12-19  
+**🍴** Forks 1.6k | **🔄** Updated 2026-12-21  
 **👤** handsomestWei — creator of the Chinese patent disclosure skill
 
 > Agent skill for Chinese patent workflows, identifying patentable ideas from designs, code, and figures, producing disclosure documents and editable Word files, and assisting with patent search, plain-language interpretation, knowledge management, and examination responses.
@@ -280,7 +280,7 @@
 ## 17. kangarooking/cangjie-skill (14k ⭐)
 
 **🔗** https://github.com/kangarooking/cangjie-skill  
-**🍴** Forks 1.6k | **🔄** Updated 2026-10-02  
+**🍴** Forks 1.6k | **🔄** Updated 2026-12-20  
 **👤** kangarooking — creator of the Cangjie Skill knowledge-distillation tool
 
 > Toolchain for distilling books, long videos, podcasts, and other high-value resources into executable agent skills and reusable workflows.
@@ -292,7 +292,7 @@
 ## 18. tw93/Kami (13k ⭐)
 
 **🔗** https://github.com/tw93/Kami  
-**🍴** Forks 598 | **🔄** Updated 2026-12-05  
+**🍴** Forks 597 | **🔄** Updated 2026-12-05  
 **👤** Tw93 — creator of Kami, Kaku, Waza, and other open-source tools
 
 > Professional document and landing-page design skill for Claude Code, Codex, Cursor, and other agents, with multilingual templates, layout rules, structural checks, and visual review for PDF, PNG, editable PPTX, and deployable web output.
@@ -328,7 +328,7 @@
 ## 21. larashero3-dotcom/lieflat-less-ai-tone (11k ⭐)
 
 **🔗** https://github.com/larashero3-dotcom/lieflat-less-ai-tone  
-**🍴** Forks 800 | **🔄** Updated 2026-11-11  
+**🍴** Forks 802 | **🔄** Updated 2026-11-11  
 **👤** Lara Shero — creator of lieflat-less-ai-tone
 
 > Writing skill grounded in a 2.83-million-character corpus study, using reusable rules to detect and reduce formulaic AI phrasing.
@@ -340,7 +340,7 @@
 ## 22. unclebob/ub-mode (9.6k ⭐)
 
 **🔗** https://github.com/unclebob/ub-mode  
-**🍴** Forks 564 | **🔄** Updated 2026-11-02  
+**🍴** Forks 570 | **🔄** Updated 2026-11-02  
 **👤** Robert C. Martin (Uncle Bob) — author of Clean Code and maintainer of ub-mode
 
 > Uncle Bob's software-engineering agent skill, drawing on parts of pstack to guide TDD, root-cause fixes, and refactoring. Uses companion tools such as Crapper, Dryer, and Mutator for deterministic checks of complexity, duplication, and test effectiveness.
@@ -364,7 +364,7 @@
 ## 24. trailofbits/skills (9.1k ⭐)
 
 **🔗** https://github.com/trailofbits/skills  
-**🍴** Forks 804 | **🔄** Updated 2026-12-17  
+**🍴** Forks 807 | **🔄** Updated 2026-12-17  
 **👤** Trail of Bits — Top-tier software security research firm, specializing in vulnerability detection and security auditing
 
 > Trail of Bits' security research, vulnerability detection, and audit workflow Claude Code skills. Python implementation.
@@ -373,10 +373,10 @@
 
 ---
 
-## 25. alchaincyf/huashu-art-motion (8.9k ⭐)
+## 25. alchaincyf/huashu-art-motion (9k ⭐)
 
 **🔗** https://github.com/alchaincyf/huashu-art-motion  
-**🍴** Forks 864 | **🔄** Updated 2026-12-11  
+**🍴** Forks 873 | **🔄** Updated 2026-12-11  
 **👤** Huashu (alchaincyf) — creator of huashu-art-motion, Nuwa, and Darwin skills
 
 > An animation skill for coding agents, with art-style recipes, explainer-video patterns, and reusable rendering components. Supports reference-animation analysis, narration storyboards, character compositing, and frame-accurate export, with scripts for output quality checks.
@@ -421,10 +421,10 @@
 
 ---
 
-## 29. google-gemini/demolab (8.1k ⭐)
+## 29. google-gemini/demolab (8.2k ⭐)
 
 **🔗** https://github.com/google-gemini/demolab  
-**🍴** Forks 515 | **🔄** Updated 2026-12-08  
+**🍴** Forks 527 | **🔄** Updated 2026-12-21  
 **👤** Gemini team — DemoLab maintainers
 
 > Agent skills from the Gemini team for frontend design and multi-agent research. One guides website layout, typography, and motion; the other works across agents to verify sources and assemble a cited report.
@@ -436,7 +436,7 @@
 ## 30. lijigang/ljg-skills (7.9k ⭐)
 
 **🔗** https://github.com/lijigang/ljg-skills  
-**🍴** Forks 872 | **🔄** Updated 2026-11-02  
+**🍴** Forks 871 | **🔄** Updated 2026-11-02  
 **👤** lijigang — Individual developer, deep practitioner of Chinese-language skill scenarios
 
 > Personal skills collection covering flashcards, learning, academic papers, and writing — optimized for Chinese-language scenarios.
@@ -445,25 +445,25 @@
 
 ---
 
-## 31. alchaincyf/darwin-skill (7.4k ⭐)
+## 31. google-gemini/gemini-skills (7.6k ⭐)
+
+**🔗** https://github.com/google-gemini/gemini-skills  
+**🍴** Forks 753 | **🔄** Updated 2026-12-18  
+**👤** Google Gemini Official Team — Maintainers of the Gemini API and SDK
+
+> Skills for Gemini API, SDK, and model/agent interaction.
+
+**Matched Capabilities**: 🤖 Agent Integration · 📦 Skills Collection
+
+---
+
+## 32. alchaincyf/darwin-skill (7.4k ⭐)
 
 **🔗** https://github.com/alchaincyf/darwin-skill  
 **🍴** Forks 748 | **🔄** Updated 2026-12-11  
 **👤** Huashu (alchaincyf) — Can't write a line of code but built an AppStore #1 paid product with AI, authored 9 tech books, open-source skills totaling nearly 60k stars
 
 > Darwin.skill — An autonomous skill evolution system. Inspired by Karpathy's autoresearch, uses autonomous experiment loops to batch-optimize skills. 9-dimension evaluation, ratchet mechanism (only retains improvements, auto-rolls back regressions).
-
-**Matched Capabilities**: 🤖 Agent Integration · 📦 Skills Collection
-
----
-
-## 32. google-gemini/gemini-skills (7.1k ⭐)
-
-**🔗** https://github.com/google-gemini/gemini-skills  
-**🍴** Forks 720 | **🔄** Updated 2026-12-18  
-**👤** Google Gemini Official Team — Maintainers of the Gemini API and SDK
-
-> Skills for Gemini API, SDK, and model/agent interaction.
 
 **Matched Capabilities**: 🤖 Agent Integration · 📦 Skills Collection
 
@@ -484,7 +484,7 @@
 ## 34. geeklee/srt-whiteboard-animation (6.2k ⭐)
 
 **🔗** https://github.com/geeklee/srt-whiteboard-animation  
-**🍴** Forks 955 | **🔄** Updated 2026-07-27  
+**🍴** Forks 956 | **🔄** Updated 2026-07-27  
 **👤** geeklee — creator of the SRT whiteboard-animation skill
 
 > Skill that turns SRT subtitles into narratively sequenced whiteboard animations, orchestrating scenes with region masks, continuous ink strokes, progressive coloring, and MP4 export.
@@ -496,7 +496,7 @@
 ## 35. antfu/skills (6.2k ⭐)
 
 **🔗** https://github.com/antfu/skills  
-**🍴** Forks 344 | **🔄** Updated 2026-12-15  
+**🍴** Forks 345 | **🔄** Updated 2026-12-15  
 **👤** Anthony Fu (antfu) — Vue/Vite core team member and frontend tooling author
 
 > Anthony Fu's curated collection of agent skills for frontend and Vue ecosystem workflows.
@@ -520,7 +520,7 @@
 ## 37. anthropics/claude-plugins-community (5k ⭐)
 
 **🔗** https://github.com/anthropics/claude-plugins-community  
-**🍴** Forks 380 | **🔄** Updated 2026-12-16  
+**🍴** Forks 379 | **🔄** Updated 2026-12-16  
 **👤** Anthropic — maintainers of the Claude community plugin directory
 
 > Read-only mirror of the community plugin marketplace for Claude Cowork and Claude Code, nightly synchronized from Anthropic's review pipeline after submission, automated security scanning, and distribution approval.
@@ -532,7 +532,7 @@
 ## 38. Nanako0129/sepia (4.1k ⭐)
 
 **🔗** https://github.com/Nanako0129/sepia  
-**🍴** Forks 258 | **🔄** Updated 2026-12-07  
+**🍴** Forks 259 | **🔄** Updated 2026-12-07  
 **👤** Nyanako (Nanako0129) — creator of the Sepia de-AI writing skills
 
 > De-AI writing skill suite for Agent Skills-compatible tools, supporting drafting, rewriting, review, and structural repair with reusable rules for fiction narratives and professional prose.
@@ -544,7 +544,7 @@
 ## 39. Dimillian/Skills (4.1k ⭐)
 
 **🔗** https://github.com/Dimillian/Skills  
-**🍴** Forks 211 | **🔄** Updated 2026-03-29  
+**🍴** Forks 210 | **🔄** Updated 2026-03-29  
 **👤** Thomas Ricou (Dimillian) — Independent iOS developer, former Chief iOS Engineer at Carousell
 
 > Dimillian's personal Codex Skills collection. Shell implementation.
@@ -556,7 +556,7 @@
 ## 40. yanliudesign/mono-color-skill (3.9k ⭐)
 
 **🔗** https://github.com/yanliudesign/mono-color-skill  
-**🍴** Forks 126 | **🔄** Updated 2026-09-02  
+**🍴** Forks 128 | **🔄** Updated 2026-09-02  
 **👤** Yan Liu — interaction designer and creator of mono-color-skill
 
 > Visual-design skill for one-ink editorial print imagery, using warm paper, halftone photography, active negative space, and restrained typography to produce coherent posters and content graphics.
@@ -568,7 +568,7 @@
 ## 41. gotalab/cc-sdd (3.8k ⭐)
 
 **🔗** https://github.com/gotalab/cc-sdd  
-**🍴** Forks 283 | **🔄** Updated 2026-10-22  
+**🍴** Forks 285 | **🔄** Updated 2026-10-22  
 **👤** Gota — agentic AI engineer and creator of cc-sdd
 
 > Lightweight SDD harness that turns approved specs into long-running autonomous implementation, organizing requirements, design, tasks, implementation, and review as skills across Claude Code, Codex, Cursor, and other tools.
@@ -580,7 +580,7 @@
 ## 42. axtonliu/axton-obsidian-visual-skills (3.7k ⭐)
 
 **🔗** https://github.com/axtonliu/axton-obsidian-visual-skills  
-**🍴** Forks 332 | **🔄** Updated 2026-06-26  
+**🍴** Forks 331 | **🔄** Updated 2026-06-26  
 **👤** Axton Liu — Practitioner in the Obsidian visualization space
 
 > Obsidian visual skills for generating Canvas/Excalidraw/Mermaid diagrams.
@@ -604,7 +604,7 @@
 ## 44. microsoft/skills (3.4k ⭐)
 
 **🔗** https://github.com/microsoft/skills  
-**🍴** Forks 394 | **🔄** Updated 2026-12-18  
+**🍴** Forks 395 | **🔄** Updated 2026-12-21  
 **👤** Microsoft Official Team — Builders of the SDK and developer tools ecosystem
 
 > Microsoft official Skills, MCP servers, and Custom Agents for SDKs. TypeScript implementation.
@@ -616,7 +616,7 @@
 ## 45. pasky/chrome-cdp-skill (3.3k ⭐)
 
 **🔗** https://github.com/pasky/chrome-cdp-skill  
-**🍴** Forks 205 | **🔄** Updated 2026-06-28  
+**🍴** Forks 204 | **🔄** Updated 2026-06-28  
 **👤** pasky — Independent developer, focused on browser automation and AI agent integration
 
 > Give your AI agent access to your live Chrome session — works out of the box, connects to tabs you already have open. CDP protocol implementation. JavaScript implementation.
@@ -640,7 +640,7 @@
 ## 47. cisco-ai-defense/skill-scanner (2.9k ⭐)
 
 **🔗** https://github.com/cisco-ai-defense/skill-scanner  
-**🍴** Forks 375 | **🔄** Updated 2026-12-17  
+**🍴** Forks 380 | **🔄** Updated 2026-12-21  
 **👤** Cisco AI Defense — Cisco's AI security team
 
 > Agent Skills security scanner by Cisco.
@@ -664,7 +664,7 @@
 ## 49. threerocks/hand-drawn-styles (2.8k ⭐)
 
 **🔗** https://github.com/threerocks/hand-drawn-styles  
-**🍴** Forks 298 | **🔄** Updated 2026-12-08  
+**🍴** Forks 299 | **🔄** Updated 2026-12-08  
 **👤** liulei (threerocks) — maintainer of the hand-drawn-styles recipe library
 
 > A tool-agnostic skill for hand-drawn image prompts. Combines subject, text, and aspect-ratio requirements with reusable style recipes to produce prompts or reference-image invocation packages for agents such as Claude Code, Cursor, and Codex.
@@ -676,7 +676,7 @@
 ## 50. hyhmrright/brooks-lint (1.6k ⭐)
 
 **🔗** https://github.com/hyhmrright/brooks-lint  
-**🍴** Forks 77 | **🔄** Updated 2026-12-19  
+**🍴** Forks 77 | **🔄** Updated 2026-12-22  
 **👤** hyhmrright — creator of the brooks-lint AI code-review skill
 
 > AI code-review skill grounded in twelve classic software-engineering books, diagnosing production-code and test-suite decay risks with cited sources, severity levels, concrete remedies, and a health score.
@@ -688,7 +688,7 @@
 ## 51. imxv/Pretty-mermaid-skills (1.6k ⭐)
 
 **🔗** https://github.com/imxv/Pretty-mermaid-skills  
-**🍴** Forks 81 | **🔄** Updated 2026-08-22  
+**🍴** Forks 82 | **🔄** Updated 2026-08-22  
 **👤** imxv — independent developer of Pretty Mermaid Skills
 
 > Agent Skill for Mermaid chart rendering with SVG and ASCII output formats.
@@ -700,7 +700,7 @@
 ## 52. open-gsd/gsd-pi (1.4k ⭐)
 
 **🔗** https://github.com/open-gsd/gsd-pi  
-**🍴** Forks 129 | **🔄** Updated 2026-12-19  
+**🍴** Forks 129 | **🔄** Updated 2026-12-21  
 **👤** Open GSD — maintainers of the GSD-Pi long-running agent development system
 
 > Spec-driven development system built on the Pi coding agent, using meta-prompting, context engineering, and an orchestration skill to keep long-running autonomous work focused, verified, and reflected in clear Git history.
@@ -724,7 +724,7 @@
 ## 54. modu-ai/moai-adk (1.3k ⭐)
 
 **🔗** https://github.com/modu-ai/moai-adk  
-**🍴** Forks 223 | **🔄** Updated 2026-12-19  
+**🍴** Forks 225 | **🔄** Updated 2026-12-22  
 **👤** Modu AI — open-source maintainers of MoAI-ADK
 
 > Spec-driven development harness for Claude Code, organizing backend, database, frontend, testing, documentation, and CI skills through plan-run-sync workflows, TRUST 5 quality gates, and multi-model routing.
@@ -733,7 +733,7 @@
 
 ---
 
-## 55. alesha-pro/tools (1.2k ⭐)
+## 55. alesha-pro/tools (1.3k ⭐)
 
 **🔗** https://github.com/alesha-pro/tools  
 **🍴** Forks 163 | **🔄** Updated 2026-11-26  
@@ -748,7 +748,7 @@
 ## 56. Kappaemme-git/codex-startup-pressure-test-skill (998 ⭐)
 
 **🔗** https://github.com/Kappaemme-git/codex-startup-pressure-test-skill  
-**🍴** Forks 91 | **🔄** Updated 2026-05-03  
+**🍴** Forks 90 | **🔄** Updated 2026-05-03  
 **👤** Francesco (Kappaemme-git) — CS student at University of Naples Federico II; author of the startup pressure-test skill
 
 > Codex skill that brutally pressure-tests startup ideas — returns verdict, scorecard, fatal flaws, first customer moves, and a 2-week MVP direction.
@@ -757,7 +757,7 @@
 
 ---
 
-## 57. warpdotdev/oz-skills (820 ⭐)
+## 57. warpdotdev/oz-skills (819 ⭐)
 
 **🔗** https://github.com/warpdotdev/oz-skills  
 **🍴** Forks 68 | **🔄** Updated 2026-08-15  
@@ -769,7 +769,7 @@
 
 ---
 
-## 58. warpdotdev/common-skills (783 ⭐)
+## 58. warpdotdev/common-skills (787 ⭐)
 
 **🔗** https://github.com/warpdotdev/common-skills  
 **🍴** Forks 54 | **🔄** Updated 2026-12-18  
@@ -781,7 +781,7 @@
 
 ---
 
-## 59. microsoft/Resource2Skill (656 ⭐)
+## 59. microsoft/Resource2Skill (662 ⭐)
 
 **🔗** https://github.com/microsoft/Resource2Skill  
 **🍴** Forks 76 | **🔄** Updated 2026-12-02  
@@ -793,7 +793,7 @@
 
 ---
 
-## 60. zhouwei713/luobo-ppt (565 ⭐)
+## 60. zhouwei713/luobo-ppt (566 ⭐)
 
 **🔗** https://github.com/zhouwei713/luobo-ppt  
 **🍴** Forks 104 | **🔄** Updated 2026-10-22  
@@ -805,7 +805,7 @@
 
 ---
 
-## 61. antvis/chart-visualization-skills (556 ⭐)
+## 61. antvis/chart-visualization-skills (557 ⭐)
 
 **🔗** https://github.com/antvis/chart-visualization-skills  
 **🍴** Forks 40 | **🔄** Updated 2026-12-04  
@@ -829,7 +829,7 @@
 
 ---
 
-## 63. almendili/skills (387 ⭐)
+## 63. almendili/skills (386 ⭐)
 
 **🔗** https://github.com/almendili/skills  
 **🍴** Forks 28 | **🔄** Updated 2026-08-18  
@@ -868,7 +868,7 @@
 ## 66. liby/dotfiles (156 ⭐)
 
 **🔗** https://github.com/liby/dotfiles  
-**🍴** Forks 12 | **🔄** Updated 2026-12-19  
+**🍴** Forks 12 | **🔄** Updated 2026-12-21  
 **👤** Bryan Lee (liby) — developer and maintainer of the dotfiles collection
 
 > Personal development-environment configuration for humans and coding agents, covering shell, editor, and agent workflow conventions for a consistent engineering context.
@@ -901,7 +901,7 @@
 
 ---
 
-## 69. MichaelRochonnn/mckinsey-bcg-consulting (105 ⭐)
+## 69. MichaelRochonnn/mckinsey-bcg-consulting (106 ⭐)
 
 **🔗** https://github.com/MichaelRochonnn/mckinsey-bcg-consulting  
 **🍴** Forks 21 | **🔄** Updated 2026-05-14  
@@ -925,7 +925,19 @@
 
 ---
 
-## 71. YouMind-OpenLab/skills (82 ⭐)
+## 71. howoneai/xiaolin-explainer-packaging (84 ⭐)
+
+**🔗** https://github.com/howoneai/xiaolin-explainer-packaging  
+**🍴** Forks 22 | **🔄** Updated 2026-11-13  
+**👤** howoneai — maintainer of the explainer-video packaging skill repository
+
+> An agent skill with a Remotion engine for packaging existing talking-head clips and scripts into explainer videos with animated charts, subtitles, transitions, and mixed audio. It does not generate presenters or scripts and is an unofficial style experiment unaffiliated with Xiao Lin Shuo or her team.
+
+**Matched Capabilities**: 🎨 Visual Design · 🤖 Agent Integration · 🚦 Quality Gates
+
+---
+
+## 72. YouMind-OpenLab/skills (83 ⭐)
 
 **🔗** https://github.com/YouMind-OpenLab/skills  
 **🍴** Forks 9 | **🔄** Updated 2026-06-05  
@@ -934,18 +946,6 @@
 > Claude Code skills from YouMind OpenLab, packaging AI-assisted learning, thinking, and content-creation workflows as reusable capabilities.
 
 **Matched Capabilities**: 🤖 Agent Integration · 📦 Skills Collection
-
----
-
-## 72. howoneai/xiaolin-explainer-packaging (82 ⭐)
-
-**🔗** https://github.com/howoneai/xiaolin-explainer-packaging  
-**🍴** Forks 21 | **🔄** Updated 2026-11-13  
-**👤** howoneai — maintainer of the explainer-video packaging skill repository
-
-> An agent skill with a Remotion engine for packaging existing talking-head clips and scripts into explainer videos with animated charts, subtitles, transitions, and mixed audio. It does not generate presenters or scripts and is an unofficial style experiment unaffiliated with Xiao Lin Shuo or her team.
-
-**Matched Capabilities**: 🎨 Visual Design · 🤖 Agent Integration · 🚦 Quality Gates
 
 ---
 
@@ -964,8 +964,8 @@
 
 ### 🛠️ Engineering & Quality
 
-- [compound-engineering-plugin](#1-everyinccompound-engineering-plugin-27k-) — Every's official Compound Engineering plugin, packaging brai…
-- [plugins](#2-cursorplugins-26k-) — Cursor's official plugin specification and marketplace repos…
+- [plugins](#1-cursorplugins-27k-) — Cursor's official plugin specification and marketplace repos…
+- [compound-engineering-plugin](#2-everyinccompound-engineering-plugin-27k-) — Every's official Compound Engineering plugin, packaging brai…
 - [skills](#3-googleskills-26k-) — Google's official agent-skills repository for its products a…
 - [prime-agent](#4-primeintellect-aiprime-agent-23k-) — Self-improving agent harness for long-running coding tasks, …
 - [Auto-claude-code-research-in-sleep](#6-wanshuiyinauto-claude-code-research-in-sleep-21k-) — ARIS ⚔️ (Auto-Research-In-Sleep) — Lightweight Markdown-only…
@@ -977,7 +977,7 @@
 - [harness](#23-revfactoryharness-95k-) — A meta-skill that designs domain-specific agent teams, defin…
 - [skills](#24-trailofbitsskills-91k-) — Trail of Bits' security research, vulnerability detection, a…
 - [superpowers-zh](#27-jnmetacodesuperpowers-zh-88k-) — Chinese community edition of superpowers — full translation …
-- [darwin-skill](#31-alchaincyfdarwin-skill-74k-) — Darwin
+- [darwin-skill](#32-alchaincyfdarwin-skill-74k-) — Darwin
 - [skills](#33-browser-actskills-65k-) — Browser automation CLI built for AI agents
 - [skills](#36-humanlayerskills-62k-) — Claude Code skills from HumanLayer for CLAUDE
 - [cc-sdd](#41-gotalabcc-sdd-38k-) — Lightweight SDD harness that turns approved specs into long-…
@@ -987,17 +987,17 @@
 - [brooks-lint](#50-hyhmrrightbrooks-lint-16k-) — AI code-review skill grounded in twelve classic software-eng…
 - [gsd-pi](#52-open-gsdgsd-pi-14k-) — Spec-driven development system built on the Pi coding agent,…
 - [moai-adk](#54-modu-aimoai-adk-13k-) — Spec-driven development harness for Claude Code, organizing …
-- [tools](#55-alesha-protools-12k-) — Collection of standalone tools, ComfyUI workflows, and agent…
-- [oz-skills](#57-warpdotdevoz-skills-820-) — Curated reusable Agent Skills for Warp AI agents and Oz — ma…
-- [common-skills](#58-warpdotdevcommon-skills-783-) — Warp's cross-repository agent-skills collection, packaging r…
-- [skills](#63-almendiliskills-387-) — Portable SKILL
+- [tools](#55-alesha-protools-13k-) — Collection of standalone tools, ComfyUI workflows, and agent…
+- [oz-skills](#57-warpdotdevoz-skills-819-) — Curated reusable Agent Skills for Warp AI agents and Oz — ma…
+- [common-skills](#58-warpdotdevcommon-skills-787-) — Warp's cross-repository agent-skills collection, packaging r…
+- [skills](#63-almendiliskills-386-) — Portable SKILL
 - [codex-skills](#64-provenchercodex-skills-278-) — Reusable skills for ChatGPT Work and Codex; its orchestrate …
 - [dao-skill](#65-gnipbaodao-skill-261-) — Meta-designer for turning ambiguous requirements into runnab…
 - [dotfiles](#66-libydotfiles-156-) — Personal development-environment configuration for humans an…
 
 ### 🔁 Development Workflows & Agent Harnesses
 
-- [compound-engineering-plugin](#1-everyinccompound-engineering-plugin-27k-) — Every's official Compound Engineering plugin, packaging brai…
+- [compound-engineering-plugin](#2-everyinccompound-engineering-plugin-27k-) — Every's official Compound Engineering plugin, packaging brai…
 - [prime-agent](#4-primeintellect-aiprime-agent-23k-) — Self-improving agent harness for long-running coding tasks, …
 - [agency-agents-zh](#5-jnmetacodeagency-agents-zh-23k-) — Chinese community edition of agency-agents with ready-to-use…
 - [Auto-claude-code-research-in-sleep](#6-wanshuiyinauto-claude-code-research-in-sleep-21k-) — ARIS ⚔️ (Auto-Research-In-Sleep) — Lightweight Markdown-only…
@@ -1008,36 +1008,36 @@
 - [ub-mode](#22-unclebobub-mode-96k-) — Uncle Bob's software-engineering agent skill, drawing on par…
 - [harness](#23-revfactoryharness-95k-) — A meta-skill that designs domain-specific agent teams, defin…
 - [superpowers-zh](#27-jnmetacodesuperpowers-zh-88k-) — Chinese community edition of superpowers — full translation …
-- [darwin-skill](#31-alchaincyfdarwin-skill-74k-) — Darwin
+- [darwin-skill](#32-alchaincyfdarwin-skill-74k-) — Darwin
 - [skills](#36-humanlayerskills-62k-) — Claude Code skills from HumanLayer for CLAUDE
 - [cc-sdd](#41-gotalabcc-sdd-38k-) — Lightweight SDD harness that turns approved specs into long-…
 - [brooks-lint](#50-hyhmrrightbrooks-lint-16k-) — AI code-review skill grounded in twelve classic software-eng…
 - [gsd-pi](#52-open-gsdgsd-pi-14k-) — Spec-driven development system built on the Pi coding agent,…
 - [nopua](#53-wuji-labsnopua-14k-) — A skill that unlocks your AI's potential through love
 - [moai-adk](#54-modu-aimoai-adk-13k-) — Spec-driven development harness for Claude Code, organizing …
-- [common-skills](#58-warpdotdevcommon-skills-783-) — Warp's cross-repository agent-skills collection, packaging r…
+- [common-skills](#58-warpdotdevcommon-skills-787-) — Warp's cross-repository agent-skills collection, packaging r…
 - [codex-skills](#64-provenchercodex-skills-278-) — Reusable skills for ChatGPT Work and Codex; its orchestrate …
 - [dao-skill](#65-gnipbaodao-skill-261-) — Meta-designer for turning ambiguous requirements into runnab…
 
 ### 🎨 Visual, UI & Content Design
 
-- [html-anything](#7-nexu-iohtml-anything-20k-) — The agentic HTML editor — your local AI agent writes the HTM…
+- [html-anything](#7-nexu-iohtml-anything-21k-) — The agentic HTML editor — your local AI agent writes the HTM…
 - [gsap-skills](#8-greensockgsap-skills-20k-) — Official GSAP animation-development skills covering the core…
 - [Kami](#18-tw93kami-13k-) — Professional document and landing-page design skill for Clau…
-- [huashu-art-motion](#25-alchaincyfhuashu-art-motion-89k-) — An animation skill for coding agents, with art-style recipes…
+- [huashu-art-motion](#25-alchaincyfhuashu-art-motion-9k-) — An animation skill for coding agents, with art-style recipes…
 - [handraw-style](#26-yang0handraw-style-89k-) — Numbered gallery and bilingual prompting skill covering 261 …
-- [demolab](#29-google-geminidemolab-81k-) — Agent skills from the Gemini team for frontend design and mu…
+- [demolab](#29-google-geminidemolab-82k-) — Agent skills from the Gemini team for frontend design and mu…
 - [srt-whiteboard-animation](#34-geekleesrt-whiteboard-animation-62k-) — Skill that turns SRT subtitles into narratively sequenced wh…
 - [mono-color-skill](#40-yanliudesignmono-color-skill-39k-) — Visual-design skill for one-ink editorial print imagery, usi…
 - [axton-obsidian-visual-skills](#42-axtonliuaxton-obsidian-visual-skills-37k-) — Obsidian visual skills for generating Canvas/Excalidraw/Merm…
 - [hand-drawn-styles](#49-threerockshand-drawn-styles-28k-) — A tool-agnostic skill for hand-drawn image prompts
 - [Pretty-mermaid-skills](#51-imxvpretty-mermaid-skills-16k-) — Agent Skill for Mermaid chart rendering with SVG and ASCII o…
-- [tools](#55-alesha-protools-12k-) — Collection of standalone tools, ComfyUI workflows, and agent…
-- [luobo-ppt](#60-zhouwei713luobo-ppt-565-) — An agent skill for creating and restyling natively editable …
-- [chart-visualization-skills](#61-antvischart-visualization-skills-556-) — AntV visualization skills for AI coding agents, turning data…
+- [tools](#55-alesha-protools-13k-) — Collection of standalone tools, ComfyUI workflows, and agent…
+- [luobo-ppt](#60-zhouwei713luobo-ppt-566-) — An agent skill for creating and restyling natively editable …
+- [chart-visualization-skills](#61-antvischart-visualization-skills-557-) — AntV visualization skills for AI coding agents, turning data…
 - [Archscribe](#62-lazypayarchscribe-403-) — Hand-drawn technical-diagram skill and local renderer for Co…
-- [skills](#63-almendiliskills-387-) — Portable SKILL
-- [xiaolin-explainer-packaging](#72-howoneaixiaolin-explainer-packaging-82-) — An agent skill with a Remotion engine for packaging existing…
+- [skills](#63-almendiliskills-386-) — Portable SKILL
+- [xiaolin-explainer-packaging](#71-howoneaixiaolin-explainer-packaging-84-) — An agent skill with a Remotion engine for packaging existing…
 
 ### 📚 Research, Writing & Knowledge Management
 
@@ -1047,15 +1047,15 @@
 - [cangjie-skill](#17-kangarookingcangjie-skill-14k-) — Toolchain for distilling books, long videos, podcasts, and o…
 - [skills](#19-slavingiaskills-11k-) — Claude Code skills based on Sahil Lavingia's "The Minimalist…
 - [lieflat-less-ai-tone](#21-larashero3-dotcomlieflat-less-ai-tone-11k-) — Writing skill grounded in a 2
-- [demolab](#29-google-geminidemolab-81k-) — Agent skills from the Gemini team for frontend design and mu…
+- [demolab](#29-google-geminidemolab-82k-) — Agent skills from the Gemini team for frontend design and mu…
 - [ljg-skills](#30-lijigangljg-skills-79k-) — Personal skills collection covering flashcards, learning, ac…
 - [sepia](#38-nanako0129sepia-41k-) — De-AI writing skill suite for Agent Skills-compatible tools,…
 - [writing-dna-skill](#43-larashero3-dotcomwriting-dna-skill-36k-) — Agent skill that distills reusable style traits from sample …
 - [OpenClaw-Medical-Skills](#46-freedomintelligenceopenclaw-medical-skills-31k-) — The largest open-source medical AI skills library, built spe…
-- [Resource2Skill](#59-microsoftresource2skill-656-) — Microsoft's open-source framework for distilling multimodal …
+- [Resource2Skill](#59-microsoftresource2skill-662-) — Microsoft's open-source framework for distilling multimodal …
 - [pi](#68-share-skillspi-107-) — Agent skills combining strategic ideas from The Art of War w…
 - [didi-skills](#70-didixuxudidi-skills-88-) — Claude Code skills for structured business and research work…
-- [skills](#71-youmind-openlabskills-82-) — Claude Code skills from YouMind OpenLab, packaging AI-assist…
+- [skills](#72-youmind-openlabskills-83-) — Claude Code skills from YouMind OpenLab, packaging AI-assist…
 
 ### 📈 Product, Career & Business
 
@@ -1066,30 +1066,30 @@
 - [codex-startup-pressure-test-skill](#56-kappaemme-gitcodex-startup-pressure-test-skill-998-) — Codex skill that brutally pressure-tests startup ideas — ret…
 - [nurijanian-skills](#67-gnurionurijanian-skills-134-) — Skills collection for product managers across Claude Code, C…
 - [pi](#68-share-skillspi-107-) — Agent skills combining strategic ideas from The Art of War w…
-- [mckinsey-bcg-consulting](#69-michaelrochonnnmckinsey-bcg-consulting-105-) — Codex skill library based on McKinsey- and BCG-style methods…
+- [mckinsey-bcg-consulting](#69-michaelrochonnnmckinsey-bcg-consulting-106-) — Codex skill library based on McKinsey- and BCG-style methods…
 - [didi-skills](#70-didixuxudidi-skills-88-) — Claude Code skills for structured business and research work…
 
 ### 🌐 Standards, Ecosystem & Skills Collections
 
-- [plugins](#2-cursorplugins-26k-) — Cursor's official plugin specification and marketplace repos…
+- [plugins](#1-cursorplugins-27k-) — Cursor's official plugin specification and marketplace repos…
 - [skills](#3-googleskills-26k-) — Google's official agent-skills repository for its products a…
 - [awesome-codex-skills](#12-composio-communityawesome-codex-skills-18k-) — Practical curated list of Codex Skills covering automation w…
 - [Skill_Seekers](#13-yusufkaraaslanskill_seekers-16k-) — A tool for converting documentation sites, GitHub repositori…
 - [skills](#16-minimax-aiskills-14k-) — MiniMax AI Skills collection
 - [ljg-skills](#30-lijigangljg-skills-79k-) — Personal skills collection covering flashcards, learning, ac…
-- [gemini-skills](#32-google-geminigemini-skills-71k-) — Skills for Gemini API, SDK, and model/agent interaction
+- [gemini-skills](#31-google-geminigemini-skills-76k-) — Skills for Gemini API, SDK, and model/agent interaction
 - [skills](#35-antfuskills-62k-) — Anthony Fu's curated collection of agent skills for frontend…
 - [claude-plugins-community](#37-anthropicsclaude-plugins-community-5k-) — Read-only mirror of the community plugin marketplace for Cla…
 - [Skills](#39-dimillianskills-41k-) — Dimillian's personal Codex Skills collection
 - [skills](#44-microsoftskills-34k-) — Microsoft official Skills, MCP servers, and Custom Agents fo…
 - [skill-scanner](#47-cisco-ai-defenseskill-scanner-29k-) — Agent Skills security scanner by Cisco
 - [SkillClaw](#48-amap-mlskillclaw-28k-) — Extracts skills from agent sessions, merges duplicates, and …
-- [oz-skills](#57-warpdotdevoz-skills-820-) — Curated reusable Agent Skills for Warp AI agents and Oz — ma…
-- [Resource2Skill](#59-microsoftresource2skill-656-) — Microsoft's open-source framework for distilling multimodal …
-- [skills](#63-almendiliskills-387-) — Portable SKILL
+- [oz-skills](#57-warpdotdevoz-skills-819-) — Curated reusable Agent Skills for Warp AI agents and Oz — ma…
+- [Resource2Skill](#59-microsoftresource2skill-662-) — Microsoft's open-source framework for distilling multimodal …
+- [skills](#63-almendiliskills-386-) — Portable SKILL
 - [codex-skills](#64-provenchercodex-skills-278-) — Reusable skills for ChatGPT Work and Codex; its orchestrate …
 - [dao-skill](#65-gnipbaodao-skill-261-) — Meta-designer for turning ambiguous requirements into runnab…
-- [skills](#71-youmind-openlabskills-82-) — Claude Code skills from YouMind OpenLab, packaging AI-assist…
+- [skills](#72-youmind-openlabskills-83-) — Claude Code skills from YouMind OpenLab, packaging AI-assist…
 - [plan-handoff](#73-wind8aiplan-handoff-1-) — Skill for turning discussions, Plan Mode output, or existing…
 
 
@@ -1116,4 +1116,4 @@ Linked projects remain under their respective upstream licenses.
 
 ---
 
-*Curated by wind8 | 2026-12-20*
+*Curated by wind8 | 2026-12-22*
